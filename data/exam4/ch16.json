@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "ch16-s1-001",
+    "chapter": 16,
+    "set": 1,
+    "question": "Phase diagrams can be used to identify alloys that are eligible for __.",
+    "options": [
+      "age softening",
+      "pressure hardening",
+      "age hardening",
+      "pressure softening",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-002",
+    "chapter": 16,
+    "set": 1,
+    "question": "Certain metal alloys can be strengthened using __ and __.",
+    "options": [
+      "supersaturation; precipitation",
+      "undersaturation; precipitation",
+      "undersaturation; dissolution",
+      "supersaturation; dissolution",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-003",
+    "chapter": 16,
+    "set": 1,
+    "question": "We can use phase diagrams and __ graphs to predict the effects of __ and __ on the strength of age-hardened alloys.",
+    "options": [
+      "phase-transformation; phases; transformations",
+      "strength vs. time; temperature; time",
+      "phase-transformation; temperature; time",
+      "isothermal-transformation; isotherms; isochrons",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-004",
+    "chapter": 16,
+    "set": 1,
+    "question": "Why do blacksmiths dip hot metal objects in water? To __ them, in order to __ them.",
+    "options": [
+      "anneal; strengthen",
+      "quench; strengthen",
+      "anneal; increase ductility",
+      "quench; increase ductility",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-005",
+    "chapter": 16,
+    "set": 1,
+    "question": "We can obtain different __ by cooling steel at different __.",
+    "options": [
+      "transmutations; isotherms",
+      "transmutations; rates",
+      "microstructures; isotherms",
+      "microstructures; rates",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-006",
+    "chapter": 16,
+    "set": 1,
+    "question": "Nucleation and crystal growth are affected by quench __ and cooling __.",
+    "options": [
+      "temperature; rates",
+      "density; mass",
+      "pressure; volume",
+      "time; temperature",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-007",
+    "chapter": 16,
+    "set": 1,
+    "question": "We can control the strength of a steel part by manipulating its __ of __.",
+    "options": [
+      "isotherm; cooling",
+      "isotherm; heating",
+      "rate; cooling",
+      "microstructure; cooling",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-008",
+    "chapter": 16,
+    "set": 1,
+    "question": "Martensite is caused by a change in __, not by __ of carbon.",
+    "options": [
+      "transmuted elements; formation",
+      "formation of elements; volume",
+      "diffusion; crystal structure",
+      "crystal structure; melting",
+      "crystal structure; diffusion"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-009",
+    "chapter": 16,
+    "set": 1,
+    "question": "Aluminum can be age hardened by adding 0.5% of Mg and 4% of __, and quenching it from a temperature of __ degrees C, and then letting it age over __.",
+    "options": [
+      "Cu; 520; 24 hours",
+      "Fe; 52; 24 days",
+      "Pb; 5; 24 hours",
+      "Na; 5200; 24 days",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-010",
+    "chapter": 16,
+    "set": 1,
+    "question": "The first aerospace aluminum alloy, used in the Wright airplane crankcase, used __ hardening to strengthen the alloy.",
+    "options": [
+      "martensitic",
+      "cementite",
+      "precipitation",
+      "work",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-011",
+    "chapter": 16,
+    "set": 1,
+    "question": "Phase diagrams of age-hardenable alloys must show __ solid-solubility with __ temperature.",
+    "options": [
+      "increasing; decreasing",
+      "constant; increasing",
+      "infinite; decreasing",
+      "decreasing; decreasing",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-012",
+    "chapter": 16,
+    "set": 1,
+    "question": "The strength of an age-hardened alloy __ with increasing ageing time at temperature, then reaches a __, and then __ after that.",
+    "options": [
+      "increases; maximum; decreases",
+      "decreases; minimum; increases",
+      "decreases; plateau; decreases",
+      "increases; plateau; increases",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-013",
+    "chapter": 16,
+    "set": 1,
+    "question": "The hardness of an age-hardened alloy __ with increasing ageing time at temperature, then reaches a __, and then __ after that.",
+    "options": [
+      "increases; maximum; decreases",
+      "decreases; minimum; increases",
+      "decreases; plateau; decreases",
+      "increases; plateau; increases",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-014",
+    "chapter": 16,
+    "set": 1,
+    "question": "An age-hardening alloy starts off as a __ before it age-hardens over time.",
+    "options": [
+      "undersaturated liquid-solution",
+      "saturated solid-solution",
+      "supersaturated liquid-solution",
+      "supersaturated solid-solution",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-015",
+    "chapter": 16,
+    "set": 1,
+    "question": "After a short period of ageing at temperature, an age-hardened alloy is underaged, and has __ and __ precipitates.",
+    "options": [
+      "globular; liquid-phase",
+      "large; underdeveloped",
+      "small; overdeveloped",
+      "large; overdeveloped",
+      "small; underdeveloped"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-016",
+    "chapter": 16,
+    "set": 1,
+    "question": "After an optimum period of ageing at temperature, an age-hardened alloy is peak-aged, and has __ and __ precipitates for strengthening of the alloy.",
+    "options": [
+      "a minimum size; a wide distribution of",
+      "the optimum size; distribution of",
+      "a maximum size; a narrow distribution of",
+      "a minimum size; a narrow distribution of",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-017",
+    "chapter": 16,
+    "set": 1,
+    "question": "After too long of a period of ageing at temperature, an age-hardened alloy is over-aged, and experiences __ of precipitates.",
+    "options": [
+      "coarsening",
+      "fine-sizing",
+      "preferential elongation",
+      "lenticularization",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-018",
+    "chapter": 16,
+    "set": 1,
+    "question": "Age hardened alloys can be used for bicycle __, __ cookware, and __ in integrated circuit chips.",
+    "options": [
+      "seats; ceramic; semiconductor transistors",
+      "frames; metal; metal interconnects",
+      "tires; ceramic; superconductor junctions",
+      "frames; polymer; electrical junctions",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-019",
+    "chapter": 16,
+    "set": 1,
+    "question": "Precipitation hardening works by a mechanism where __ impede __.",
+    "options": [
+      "precipitates; dislocation motion",
+      "precipitates; dislocation formation",
+      "dislocations; precipitate motion",
+      "vacancies; dislocation creation",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-020",
+    "chapter": 16,
+    "set": 1,
+    "question": "Precipitation hardening is used in the __ system.",
+    "options": [
+      "Cu-Cu",
+      "Al-Cu",
+      "Fe-Cu",
+      "CH3OH",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-021",
+    "chapter": 16,
+    "set": 1,
+    "question": "Precipitation hardening is used in the __ system.",
+    "options": [
+      "Cu-Cu",
+      "C2H6",
+      "Mg-Al",
+      "CH3OH",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-022",
+    "chapter": 16,
+    "set": 1,
+    "question": "The first phase of precipitation hardening of Al-Cu is to __ the alloy to form a __.",
+    "options": [
+      "solution quench; single-phase liquid",
+      "dissolution quench; two-phase solid-solution",
+      "solution heat-treat; single-phase solid-solution",
+      "dissolution heat-treat; two-phase liquid",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-023",
+    "chapter": 16,
+    "set": 1,
+    "question": "The second phase of precipitation hardening of Al-Cu is to __ the alloy to __.",
+    "options": [
+      "solution quench; form a single-phase liquid",
+      "quench; room-temperature",
+      "solution heat-treat; form a single-phase solid-solution",
+      "heat; melting point",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-024",
+    "chapter": 16,
+    "set": 1,
+    "question": "The third phase of precipitation hardening of Al-Cu is to __ the alloy to __ and __ small __ precipitates within the Al matrix.",
+    "options": [
+      "slowly cool; nucleate; grow; theta-phase",
+      "reheat; dissolve; remove; Al",
+      "reheat; nucleate; grow; theta-phase",
+      "rapidly quench; dissolve; remove; Cu",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-025",
+    "chapter": 16,
+    "set": 1,
+    "question": "During precipitation hardening of Al-Cu, the strength of the alloy __ as the precipitates __ and initially __ in size, until they reach __.",
+    "options": [
+      "increases; dissolve; grow smaller; a minimum size",
+      "increases; nucleate; grow larger; an optimum size",
+      "decreases; dissolve; grow smaller; a minimum size",
+      "decreases; nucleate; grow larger; an optimum size",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-026",
+    "chapter": 16,
+    "set": 1,
+    "question": "During precipitation hardening of Al-Cu, the hardness of the alloy __ as the precipitates __ and initially __ in size, until they reach __.",
+    "options": [
+      "increases; nucleate; grow; an optimum size",
+      "increases; dissolve; shrink; a minimum size",
+      "decreases; nucleate; grow; a maximum size",
+      "decreases; dissolve; shrink; an optimum size",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-027",
+    "chapter": 16,
+    "set": 1,
+    "question": "During precipitation hardening of Al-Cu, the strength of the alloy __ as the precipitates __ beyond the __.",
+    "options": [
+      "increases a lot; shrinks; minimum size",
+      "increases a lot; coarsens; minimum size",
+      "decreases a bit; coarsens; optimum size",
+      "decreases a bit; shrinks; maximum size",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-028",
+    "chapter": 16,
+    "set": 1,
+    "question": "During precipitation hardening of Al-Cu, the hardness of the alloy __ as the precipitates __ beyond the __.",
+    "options": [
+      "increases a lot; shrinks; minimum size",
+      "increases a lot; coarsens; minimum size",
+      "decreases a bit; coarsens; optimum size",
+      "decreases a bit; shrinks; maximum size",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-029",
+    "chapter": 16,
+    "set": 1,
+    "question": "An Al-Cu alloy with a small wt% Cu, develops theta-double-prime phase regions when it is heat-treated. This phase is __ and __ with the alpha-phase lattice.",
+    "options": [
+      "ordered; coherent",
+      "ordered; incoherent",
+      "disordered; incoherent",
+      "disordered; coherent",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s1-030",
+    "chapter": 16,
+    "set": 1,
+    "question": "The theta-double-prime phase creates __ strain fields in the Aluminum matrix.",
+    "options": [
+      "small",
+      "large",
+      "electrical",
+      "magnetic",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-001",
+    "chapter": 16,
+    "set": 2,
+    "question": "Upon further heat-treatment, the theta phase forms in the Al-Cu alloy. The theta phase is __ and __ with the aluminum lattice.",
+    "options": [
+      "disordered; coherent",
+      "ordered; incoherent",
+      "disordered; incoherent",
+      "ordered; coherent",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-002",
+    "chapter": 16,
+    "set": 2,
+    "question": "The incoherent theta phase in an Al-Cu alloy has misfit __ that provide __ around the particle.",
+    "options": [
+      "vacancies; dislocations",
+      "dislocations; vacancies",
+      "interstitials; strain relief",
+      "dislocations; strain relief",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-003",
+    "chapter": 16,
+    "set": 2,
+    "question": "An incoherent boundary (between a precipitate and the matrix around it) has misfit __ in the boundary.",
+    "options": [
+      "vacancies",
+      "cementite",
+      "grain-boundaries",
+      "stacking faults",
+      "dislocations"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-004",
+    "chapter": 16,
+    "set": 2,
+    "question": "A coherent boundary (between a precipitate and the matrix around it) has __ dislocations.",
+    "options": [
+      "only negative",
+      "only positive",
+      "misfit",
+      "no misfit",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-005",
+    "chapter": 16,
+    "set": 2,
+    "question": "Precipitate hardening occurs by formation of __ dispersed __.",
+    "options": [
+      "coarsely; voids",
+      "finely; precipitates",
+      "elongated; needles",
+      "coarse; globules",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-006",
+    "chapter": 16,
+    "set": 2,
+    "question": "Al-Mg alloys are __ hardenable.",
+    "options": [
+      "not precipitate",
+      "precipitation",
+      "cavitation",
+      "matrix",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-007",
+    "chapter": 16,
+    "set": 2,
+    "question": "Precipitation hardening typically uses a __ step heat-treatment process to accomplish the hardening.",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "5",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-008",
+    "chapter": 16,
+    "set": 2,
+    "question": "The first step in precipitation hardening is to __ to form a __.",
+    "options": [
+      "solution-treat; single-phase",
+      "quench; martensite",
+      "quench; two-phase structure",
+      "solution-treat; two-phase",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-009",
+    "chapter": 16,
+    "set": 2,
+    "question": "The second step in precipitation hardening is to __ to form a __ alloy.",
+    "options": [
+      "solution-treat; single-phase",
+      "quench rapidly; supersaturated single-phase",
+      "heat slowly; supersaturated two-phase material",
+      "quench rapidly; unsaturated single-phase",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-010",
+    "chapter": 16,
+    "set": 2,
+    "question": "The third step in precipitation hardening is to __ the alloy at __ temperature or at __ temperature.",
+    "options": [
+      "heat; high; melting",
+      "cool; low; freezing",
+      "age; an intermediate; room",
+      "heat; low; freezing",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-011",
+    "chapter": 16,
+    "set": 2,
+    "question": "Aging an alloy at an intermediate temperature is called __ ageing.",
+    "options": [
+      "low",
+      "intermediate",
+      "coarse",
+      "artificial",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-012",
+    "chapter": 16,
+    "set": 2,
+    "question": "Aging an alloy at room temperature is called __ ageing.",
+    "options": [
+      "room",
+      "low",
+      "fine",
+      "artificial",
+      "natural"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-013",
+    "chapter": 16,
+    "set": 2,
+    "question": "Aging an alloy at __ is called natural ageing.",
+    "options": [
+      "0 degrees C",
+      "the melting point of the alloy",
+      "room temperature",
+      "half the melting point of the alloy",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-014",
+    "chapter": 16,
+    "set": 2,
+    "question": "Non-ferrous alloys such as __, __, __, __ alloys can be precipitate hardened.",
+    "options": [
+      "Fe; Al; Ti; Mg",
+      "Cu; Fe; Ti; Mg",
+      "Cu; Al; Ti; Mg",
+      "Cu; Al; Fe; Mg",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-015",
+    "chapter": 16,
+    "set": 2,
+    "question": "Phase diagrams can be used to identify alloys eligible for __.",
+    "options": [
+      "age hardening",
+      "wear softening",
+      "age softening",
+      "wear hardening",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-016",
+    "chapter": 16,
+    "set": 2,
+    "question": "Certain metal alloys can be __ using __ and __.",
+    "options": [
+      "softened; supersaturation; dissolution",
+      "strengthened; undersaturation; dissolution",
+      "strengthened; undersaturation; dissolution",
+      "softened; undersaturation; precipitation",
+      "strengthened; supersaturation; precipitation"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-017",
+    "chapter": 16,
+    "set": 2,
+    "question": "Age-hardening can change the __ of an alloy and thereby contribute to its hardening.",
+    "options": [
+      "composition",
+      "elements",
+      "microstructure",
+      "transmutation",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-018",
+    "chapter": 16,
+    "set": 2,
+    "question": "Phase diagrams and __ vs __ graphs can be used to predict the optimum __ and __ for the strongest age-hardened alloys.",
+    "options": [
+      "hardness; temperature; pressure; stress",
+      "strength; anneal-time; temperature; time",
+      "toughness; anneal-time; pressure; time",
+      "fatigue; temperature; temperature; stress",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-019",
+    "chapter": 16,
+    "set": 2,
+    "question": "Age hardening can also be called __ hardening.",
+    "options": [
+      "case",
+      "tempering",
+      "precipitation",
+      "dislocation",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-020",
+    "chapter": 16,
+    "set": 2,
+    "question": "Age hardening is a method of __ metals to __ properties.",
+    "options": [
+      "heat-treating; optimize",
+      "quenching; strengthen",
+      "quenching; soften",
+      "heat-treating; maximize",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-021",
+    "chapter": 16,
+    "set": 2,
+    "question": "Age hardening is a method of __ strengthening.",
+    "options": [
+      "case",
+      "dispersion",
+      "dislocation",
+      "transmutation",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-022",
+    "chapter": 16,
+    "set": 2,
+    "question": "Age hardening usually increases the __ of the alloy.",
+    "options": [
+      "ductility",
+      "strength",
+      "softness",
+      "lenticularity",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-023",
+    "chapter": 16,
+    "set": 2,
+    "question": "Age hardening usually increases the __ of the alloy.",
+    "options": [
+      "toughness",
+      "ductility",
+      "softness",
+      "microstructure",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-024",
+    "chapter": 16,
+    "set": 2,
+    "question": "Age hardening is typically performed in __ steps.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-025",
+    "chapter": 16,
+    "set": 2,
+    "question": "During solution treatment, an alloy is heated __ the __ temperature to dissolve __ to form a __ single-phase structure.",
+    "options": [
+      "below; solvus; the alloy matrix; homogenous",
+      "below; liquidus; second-phase particles; heterogenous",
+      "above; solvus; second-phase particles; homogenous",
+      "above; liquidus; the alloy matrix; heterogenous",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-026",
+    "chapter": 16,
+    "set": 2,
+    "question": "During quenching, the alloy is __ cooled to __ temperature from __ temperature single-phase __ region to form a __ solid-solution in the __ region of the phase diagram.",
+    "options": [
+      "slowly; room; a high; liquid-solution; undersaturated; 1-phase",
+      "rapidly; zero; a high; liquid-solution; supersaturated; 1-phase",
+      "rapidly; room; a low; solid-solution; undersaturated; 2-phase",
+      "rapidly; room; a high; solid-solution; supersaturated; 2-phase",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-027",
+    "chapter": 16,
+    "set": 2,
+    "question": "During natural ageing, __ form at __ temperature, to provide __ strengthening.",
+    "options": [
+      "voids; high; maximum",
+      "precipitates; high; maximum",
+      "precipitates; room; optimum",
+      "voids; room; optimum",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-028",
+    "chapter": 16,
+    "set": 2,
+    "question": "During artificial ageing, __ form __ room temperature, but below the __ temperature, to provide __ strengthening.",
+    "options": [
+      "voids; above; solvus; void",
+      "precipitates; above; solvus; precipitate",
+      "voids; below; solidus; void",
+      "precipitates; below; solidus; matrix",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-029",
+    "chapter": 16,
+    "set": 2,
+    "question": "The higher the temperature of the ageing of an alloy, the __ the spacing of the __. This then affects the __ of the alloy.",
+    "options": [
+      "closer; matrix atoms; ductility",
+      "closer; precipitates; hardness",
+      "wider; matrix atoms; strength",
+      "wider; precipitates; strength",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s2-030",
+    "chapter": 16,
+    "set": 2,
+    "question": "The Wright Flyer crankcase was the first known use of __.",
+    "options": [
+      "case hardening",
+      "precipitation hardening",
+      "case softening",
+      "dislocation hardening",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s3-061",
+    "chapter": 16,
+    "set": 3,
+    "question": "Alloys that can be age hardened include __, __ and __.",
+    "options": [
+      "Al; Cu; Sn",
+      "Pb-Sn; Pb2Sn; PbSn",
+      "Fe; Ni; Cr",
+      "Mg-Al; Cu-Be; Cu-Sn",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s3-062",
+    "chapter": 16,
+    "set": 3,
+    "question": "Tempered Martensite is formed by __ martensite.",
+    "options": [
+      "martensiting",
+      "age-hardening",
+      "melting",
+      "quenching",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s3-063",
+    "chapter": 16,
+    "set": 3,
+    "question": "The microstructure of the Wright Flyer crankcase shows __ resulting from __ after __.",
+    "options": [
+      "case-hardening; heating; forming",
+      "age-hardening; heating; casting",
+      "crank-hardening; quenching; drawing",
+      "age-hardening; quenching; sintering",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch16-s3-064",
+    "chapter": 16,
+    "set": 3,
+    "question": "The Wright Flyer crankcase was made of __ with __ and __ alloying elements.",
+    "options": [
+      "Fe; Sn; Pb",
+      "Fe; Cu; Mg",
+      "Al; Cu; Fe",
+      "Pb; Sn; Sb",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
