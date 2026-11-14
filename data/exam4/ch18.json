@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "ch18-s1-001",
+    "chapter": 18,
+    "set": 1,
+    "question": "There are differences in processing between __ and __ polymers.",
+    "options": [
+      "thermoplastic; thermoelastic",
+      "thermoplastic; thermoset",
+      "thermoelastic; cryoelastic",
+      "cryoset; thermoset",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-002",
+    "chapter": 18,
+    "set": 1,
+    "question": "The polymer glass-transition temperature (Tg) is the temperature at which the polymer transitions from a __ material to a __.",
+    "options": [
+      "brittle solid; leathery material",
+      "leathery; brittle solid",
+      "elastic; ductile solid",
+      "solid; liquid glass",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-003",
+    "chapter": 18,
+    "set": 1,
+    "question": "The polymer glass transition occurs due to __ of C-C bond segments of __ of 10-15 __ bonded atoms along the polymer-chain backbone.",
+    "options": [
+      "freeing; rotations; ionic",
+      "freeing; elongations; covalently",
+      "freezing; rotations; covalently",
+      "freezing; elongations; ionic",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-004",
+    "chapter": 18,
+    "set": 1,
+    "question": "The glass transition temperature of polystyrene is __ C.",
+    "options": [
+      "100",
+      "0",
+      "10",
+      "1000",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-005",
+    "chapter": 18,
+    "set": 1,
+    "question": "The glass transition temperature of Bakelite is __ C.",
+    "options": [
+      "18",
+      "180",
+      "1.8",
+      "1800",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-006",
+    "chapter": 18,
+    "set": 1,
+    "question": "The glass transition temperature of natural rubber is __ C.",
+    "options": [
+      "90",
+      "9",
+      "minus 90",
+      "minus 9",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-007",
+    "chapter": 18,
+    "set": 1,
+    "question": "As the temperature is increased, a polymer moves from __ to __ to __ to __ states.",
+    "options": [
+      "leathery; rubbery; viscous; glassy",
+      "rubbery; viscous; glassy; leathery",
+      "viscous; glassy; leathery; rubbery",
+      "glassy; leathery; rubbery; viscous",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-008",
+    "chapter": 18,
+    "set": 1,
+    "question": "The __ vs __ curve is used to determine the glass-transition temperature of a polymer.",
+    "options": [
+      "E; temperature",
+      "Log E; temperature",
+      "stress; strain",
+      "pressure; volume",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-009",
+    "chapter": 18,
+    "set": 1,
+    "question": "E is the __ modulus of the polymer.",
+    "options": [
+      "elastomeric",
+      "energy",
+      "Young's",
+      "emission",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-010",
+    "chapter": 18,
+    "set": 1,
+    "question": "Silly putty __ at a low strain rate, but __ at a high strain rate.",
+    "options": [
+      "cracks; flows smoothly",
+      "flows smoothly; cracks",
+      "is brittle; is ductile",
+      "is hard; is soft",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-011",
+    "chapter": 18,
+    "set": 1,
+    "question": "Thermoplastic polymers can be __ or __ in structure.",
+    "options": [
+      "elastomers; thermosetics",
+      "elastomers; thermosets",
+      "amorphous; semicrystalline",
+      "amorphous; crystalline",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-012",
+    "chapter": 18,
+    "set": 1,
+    "question": "Heat-set polymers can be __ or __.",
+    "options": [
+      "plastomers; thermosetics",
+      "elastomers; thermosets",
+      "amorphous; crystalline",
+      "amorphous; semicrystalline",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-013",
+    "chapter": 18,
+    "set": 1,
+    "question": "Elastomers are __ cross-linked.",
+    "options": [
+      "lightly",
+      "heavily",
+      "not",
+      "infinitely",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-014",
+    "chapter": 18,
+    "set": 1,
+    "question": "Thermosets are __ cross-linked.",
+    "options": [
+      "lightly",
+      "heavily",
+      "not",
+      "infinitely",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-015",
+    "chapter": 18,
+    "set": 1,
+    "question": "A plastic wine glass is made of __ polymer.",
+    "options": [
+      "amorphous thermoplastic",
+      "crystalline thermoplastic",
+      "amorphous thermoset",
+      "crystalline thermoset",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-016",
+    "chapter": 18,
+    "set": 1,
+    "question": "A heavy-duty garbage bag is made of __ polymer.",
+    "options": [
+      "amorphous thermoplastic",
+      "semicrystalline thermoplastic",
+      "amorphous thermoset",
+      "crystalline thermoset",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-017",
+    "chapter": 18,
+    "set": 1,
+    "question": "The soles of sneakers are made of __ polymer.",
+    "options": [
+      "thermoset",
+      "thermoplastic",
+      "heat-set elastomer",
+      "cryoelastic",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-018",
+    "chapter": 18,
+    "set": 1,
+    "question": "Previous generations of black hard-plastic rotary-dial telephones were made of __ polymer.",
+    "options": [
+      "heat-set elastomer",
+      "cryoelastic",
+      "thermoplastic",
+      "heat-set thermoset",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-019",
+    "chapter": 18,
+    "set": 1,
+    "question": "Semicrystalline polymers form __ as they cool down from the melt.",
+    "options": [
+      "cementite",
+      "spherulites",
+      "polymerite",
+      "cubic crystals",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-020",
+    "chapter": 18,
+    "set": 1,
+    "question": "Semicrystalline polymer spherulites contain __ and __ regions.",
+    "options": [
+      "crystalline; cementite",
+      "cubic; amorphous",
+      "crystalline; amorphous",
+      "monoclinic; cubic",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-021",
+    "chapter": 18,
+    "set": 1,
+    "question": "The crystalline regions of polymer spherulites contain __ crystalline __.",
+    "options": [
+      "semi; globules",
+      "amorphous; crystals",
+      "semi; lamellae",
+      "chain-folded; lamellae",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-022",
+    "chapter": 18,
+    "set": 1,
+    "question": "Each spherulite in a semicrystalline polymer originates at a __ site.",
+    "options": [
+      "nucleation",
+      "growth",
+      "spherulite",
+      "crystal",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-023",
+    "chapter": 18,
+    "set": 1,
+    "question": "The melting point of polyethylene crystallites is __ C.",
+    "options": [
+      "1.3",
+      "13",
+      "1300",
+      "130",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-024",
+    "chapter": 18,
+    "set": 1,
+    "question": "Between the crystalline arms of a polymer spherulite, the polymer is __.",
+    "options": [
+      "semicrystalline",
+      "amorphous",
+      "cubic",
+      "monoclinic",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-025",
+    "chapter": 18,
+    "set": 1,
+    "question": "The glass-transition temperature of polyethylene amorphous material is __ degrees C.",
+    "options": [
+      "900",
+      "90",
+      "minus 90",
+      "minus 9",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-026",
+    "chapter": 18,
+    "set": 1,
+    "question": "The amorphous material in a polymer spherulite has __ tie __ that __ the crystalline arms together.",
+    "options": [
+      "amorphous; regions; tie",
+      "semicrystalline; atoms; connect",
+      "semicrystalline; atoms; bind",
+      "interlamellar; molecules; tie",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-027",
+    "chapter": 18,
+    "set": 1,
+    "question": "In between polymer spherulites, there are __.",
+    "options": [
+      "interspherulitic boundaries",
+      "wide amorphous zones",
+      "wide semicrystalline zones",
+      "cubic crystals",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-028",
+    "chapter": 18,
+    "set": 1,
+    "question": "Cross-polarized light reveals __ in each spherulite.",
+    "options": [
+      "Maltese spheres",
+      "a Maltese cross",
+      "cubic crystals",
+      "monoclinic crystals",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-029",
+    "chapter": 18,
+    "set": 1,
+    "question": "The Callister classification classifies polymers as __, __, __ and __ polymers.",
+    "options": [
+      "thermoset; thermoplastic; elastomeric; plastomeric",
+      "amorphous; semicrystalline; crystalline; hypocrystalline",
+      "linear; branched; cross-linked; network",
+      "nonlinear; branched; cross-linked; network",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s1-030",
+    "chapter": 18,
+    "set": 1,
+    "question": "The starting materials for polymer processing are usually in __ form.",
+    "options": [
+      "particulate",
+      "liquid",
+      "gas",
+      "sheet",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-001",
+    "chapter": 18,
+    "set": 2,
+    "question": "Particulate forms of polymers include __, __ and __.",
+    "options": [
+      "cubes; beads; granulates",
+      "pellets; beads; granulates",
+      "cubes; hexagons; amorphous sheets",
+      "pellets; hexagons; amorphous sheets",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-002",
+    "chapter": 18,
+    "set": 2,
+    "question": "Polymers are supplied in particulate form because such forms are easy to __, __, __, __, __ and __.",
+    "options": [
+      "amorphize; handle; blend; disperse; feed; process",
+      "transport; amorphize; blend; store; grow; planarize",
+      "transport; handle; blend; store; feed; process",
+      "transport; handle; amorphize; disperse; grow; planarize",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-003",
+    "chapter": 18,
+    "set": 2,
+    "question": "The sizes of polymer particulates are typically in the __ to __ range.",
+    "options": [
+      "micron; cm",
+      "cm; mm",
+      "meter; cm",
+      "micron; mm",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-004",
+    "chapter": 18,
+    "set": 2,
+    "question": "Thermoplastics can be __ or __ in nature.",
+    "options": [
+      "semicrystalline; monoclinic",
+      "plastic; elastic",
+      "magnetic; electric",
+      "cubic; monoclinic",
+      "amorphous; crystalline"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-005",
+    "chapter": 18,
+    "set": 2,
+    "question": "Thermoplastics can be __ melted and __.",
+    "options": [
+      "irreversibly; degraded",
+      "irreversibly; solidified",
+      "reversibly; degraded",
+      "reversibly; solidified",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-006",
+    "chapter": 18,
+    "set": 2,
+    "question": "Thermoplastics are __.",
+    "options": [
+      "not recyclable",
+      "partially recyclable",
+      "recyclable",
+      "all of the above",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-007",
+    "chapter": 18,
+    "set": 2,
+    "question": "Heat-set polymers are __ or __.",
+    "options": [
+      "thermoplastics; plastomers",
+      "thermosets; elastomers",
+      "thermosets; cermets",
+      "thermoplastics; cermets",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-008",
+    "chapter": 18,
+    "set": 2,
+    "question": "Heating of a thermoset polymer creates a __.",
+    "options": [
+      "highly crosslinked 3D network",
+      "lightly crosslinked 2-D network",
+      "linearly-linked 2-D mesh",
+      "linearly-linked 1D chain",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-009",
+    "chapter": 18,
+    "set": 2,
+    "question": "Heating of an elastomer polymer creates a __.",
+    "options": [
+      "heavily crosslinked 3D network",
+      "lightly crosslinked 3D network",
+      "lightly crosslinked 2-D mesh",
+      "heavily crosslinked 1D chain",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-010",
+    "chapter": 18,
+    "set": 2,
+    "question": "Thermoset polymers are __.",
+    "options": [
+      "recyclable",
+      "partially recyclable",
+      "non-recyclable",
+      "all of the above",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-011",
+    "chapter": 18,
+    "set": 2,
+    "question": "Elastomer polymers are __.",
+    "options": [
+      "recyclable",
+      "partially recyclable",
+      "non-recyclable",
+      "all of the above",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-012",
+    "chapter": 18,
+    "set": 2,
+    "question": "Examples of thermoplastics include __, __ and __.",
+    "options": [
+      "polycarbonate; polypropylene; polystyrene",
+      "all of the other listed options are thermoplastics",
+      "polyethylene; polyvinylchloride; polystyrene",
+      "polyethylene; polypropylene; polycarbonate",
+      "polyethylene; polypropylene; polystyrene"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-013",
+    "chapter": 18,
+    "set": 2,
+    "question": "Examples of elastomers include __ and __.",
+    "options": [
+      "polyethylene; polyisoprene",
+      "polybutadiene; polyethylene",
+      "polybutadiene; polyisoprene",
+      "polycarbonate; polyisoprene",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-014",
+    "chapter": 18,
+    "set": 2,
+    "question": "Examples of thermoset polymers include __, __ and __.",
+    "options": [
+      "polyethylene; urethane; epoxy",
+      "Bakelite; polyethylene; epoxy",
+      "Bakelite; urethane; polyethylene",
+      "Bakelite; urethane; epoxy",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-015",
+    "chapter": 18,
+    "set": 2,
+    "question": "When a thermoset polymer part is reheated, it __ its shape until it eventually __ at a high enough temperature.",
+    "options": [
+      "loses; melts",
+      "loses; vaporizes",
+      "retains; liquifies",
+      "retains; vaporizes",
+      "retains; degrades"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-016",
+    "chapter": 18,
+    "set": 2,
+    "question": "An elastomer customer-product is created by adding in a __ to the elastomer, __, __ and then __ the elastomer.",
+    "options": [
+      "crosslink agent; mixing; shaping; reacting",
+      "stressing agent; straining; drawing; painting",
+      "crosslink agent; stressing; shaping; reacting",
+      "strain agent; mixing; stressing; painting",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-017",
+    "chapter": 18,
+    "set": 2,
+    "question": "Crosslink agents for elastomers include __ and __.",
+    "options": [
+      "iron; steel",
+      "sulfur; oxygen",
+      "copper; brass",
+      "chlorine; hydrogen",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-018",
+    "chapter": 18,
+    "set": 2,
+    "question": "A thermoset prepolymer is __ into a shape and then __ to form the end-customer product.",
+    "options": [
+      "drawn; reacted",
+      "cast; painted",
+      "pressed; reacted",
+      "cast; drawn",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-019",
+    "chapter": 18,
+    "set": 2,
+    "question": "Injection molding is used for the processing of __ and some __.",
+    "options": [
+      "thermoelastics; ceramics",
+      "thermoelastics; thermosets",
+      "thermoplastics; ceramics",
+      "thermoplastics; thermosets",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-020",
+    "chapter": 18,
+    "set": 2,
+    "question": "During polymer injection molding, the injection __ retracts, and plastic __ drop from a __ into the injection barrel. The ram then forces plastic into the __ (around the __) to melt. The molten plastic is then injected into a __ to take its final shape.",
+    "options": [
+      "mold; sheets; hopper; cryo-chamber; spreader; shaper",
+      "ram; pellets; vaporizer; heat chamber; shaper; mold cavity",
+      "mold; sheets; vaporizer; cryo-chamber; spreader; shaper",
+      "mold; sheets; hopper; cryo-chamber; shaper; shaper",
+      "ram; pellets; hopper; heat chamber; spreader; mold cavity"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-021",
+    "chapter": 18,
+    "set": 2,
+    "question": "The plastic parts of mobile phones, wireless phones, plugs and rubber pens are often manufactured by __.",
+    "options": [
+      "injection molding",
+      "casting",
+      "drawing",
+      "rolling",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-022",
+    "chapter": 18,
+    "set": 2,
+    "question": "Plastic tubing and pipes are made by a process of __.",
+    "options": [
+      "injection molding",
+      "extrusion",
+      "casting",
+      "drawing",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-023",
+    "chapter": 18,
+    "set": 2,
+    "question": "Plastic sheets and films are made by a process of __.",
+    "options": [
+      "extrusion",
+      "injection molding",
+      "drawing",
+      "casting",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-024",
+    "chapter": 18,
+    "set": 2,
+    "question": "Extruded plastic parts can have __ or __ cross-sections.",
+    "options": [
+      "one; two",
+      "thermoset; thermoplastic",
+      "open; closed",
+      "plastic; elastic",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-025",
+    "chapter": 18,
+    "set": 2,
+    "question": "Examples of open cross-section plastic parts include __.",
+    "options": [
+      "tubes",
+      "pipes",
+      "wires",
+      "channels",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-026",
+    "chapter": 18,
+    "set": 2,
+    "question": "Examples of closed cross-section plastic parts include __ and __.",
+    "options": [
+      "tubes; pipes",
+      "single channels",
+      "dual channels",
+      "all of the above",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-027",
+    "chapter": 18,
+    "set": 2,
+    "question": "During extrusion forming of plastic pipes, plastic __ drop from a __ onto a turning screw. The plastic __ melt as the screw pushes them past __. Molten polymer is then __ from a shaping __ to form the plastic product.",
+    "options": [
+      "sheets; vaporizer; sheets; vaporizers; cast; die",
+      "pellets; feed hopper; pellets; heaters; extruded; die",
+      "sheets; feed hopper; sheets; vaporizers; extruded; mold",
+      "pellets; vaporizer; pellets; heaters; cast; mold",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-028",
+    "chapter": 18,
+    "set": 2,
+    "question": "Injection blow molding is commonly used to make plastic __.",
+    "options": [
+      "water bottles",
+      "sheets",
+      "tubes",
+      "wires",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-029",
+    "chapter": 18,
+    "set": 2,
+    "question": "A parison is a __ mass of molten __ or __.",
+    "options": [
+      "cubic; glass; plastic",
+      "cubic; paper; wood",
+      "rounded; glass; plastic",
+      "rounded; paper; wood",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s2-030",
+    "chapter": 18,
+    "set": 2,
+    "question": "During injection blow molding, a parison is __ around a __. The __ is then opened and the parison is transferred to a __ mold. The __ is inflated to conform to the __. The mold is then opened and the __ is removed.",
+    "options": [
+      "injection-molded; blowing rod; injection-mold; blow; soft polymer; blow mold; blown product",
+      "cast; casting rod; casting-mold; blow; liquid polymer; cast mold; cast product",
+      "drawn; drawing rod; drawing-mold; blow; soft polymer; drawn mold; drawn product",
+      "extruded; extrusion rod; extrusion-mold; blow; liquid polymer; extrusion mold; extrusion product",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s3-003",
+    "chapter": 18,
+    "set": 3,
+    "question": "The process of blown-film extrusion begins with __ of a plastic __ that is drawn upward while still __, and simultaneously __ by __ inflated into it through a __.",
+    "options": [
+      "injection; wire; liquid; expanded; air; mold",
+      "extrusion; tube; molten; extruded; water; die",
+      "injection; wire; liquid; injected; water; mold",
+      "injection; tube; liquid; injected; air; die",
+      "extrusion; tube; molten; expanded; air; die"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s3-005",
+    "chapter": 18,
+    "set": 3,
+    "question": "In a four-roll calendar process, a wad of __ is passed through a series of __ to __ the thickness of the plastic to the desired __.",
+    "options": [
+      "elastic; sheets; reduce; volume",
+      "elastic; rolls; increase; mass",
+      "plastic; rolls; reduce; gage",
+      "plastic; sheets; increase; mass",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s3-008",
+    "chapter": 18,
+    "set": 3,
+    "question": "Kevlar fibers are made by a process of __.",
+    "options": [
+      "drawing",
+      "extrusion",
+      "wet spinning",
+      "injection",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch18-s3-012",
+    "chapter": 18,
+    "set": 3,
+    "question": "Reaction injection molding is used for manufacture of __.",
+    "options": [
+      "garbage bags",
+      "shoe-soles",
+      "wires",
+      "car bumpers",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
