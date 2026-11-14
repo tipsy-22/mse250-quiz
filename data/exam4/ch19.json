@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "ch19-s1-001",
+    "chapter": 19,
+    "set": 1,
+    "question": "The __ and __ behavior of polymers are different in the four regions of the log modulus vs temperature graph.",
+    "options": [
+      "atomic; thermal",
+      "mechanical; electrical",
+      "electrical; thermal",
+      "mechanical; magnetic",
+      "mechanical; thermal"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-002",
+    "chapter": 19,
+    "set": 1,
+    "question": "__ factors in a polymer can affect its __ behavior.",
+    "options": [
+      "electrical; thermal",
+      "magnetic; thermal",
+      "chemical; electrical",
+      "chemical; thermal",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-003",
+    "chapter": 19,
+    "set": 1,
+    "question": "A polymer's __ can modify its __ and __ properties.",
+    "options": [
+      "atoms; thermal; mechanical",
+      "thermal properties; atomic; mechanical",
+      "structure; thermal; mechanical",
+      "mechanical properties; atomic; thermal",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-004",
+    "chapter": 19,
+    "set": 1,
+    "question": "The strain-rate that a polymer is exposed to affects its __ and __ properties.",
+    "options": [
+      "chemical; thermal",
+      "thermal; mechanical",
+      "mechanical; chemical",
+      "electrical; chemical",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-005",
+    "chapter": 19,
+    "set": 1,
+    "question": "The __ of an elastomer affects its __ properties.",
+    "options": [
+      "degree of cross-linking; mechanical",
+      "mechanical properties; cross-linking",
+      "degree of linear-linking; mechanical",
+      "degree of cross-linking; electrical",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-006",
+    "chapter": 19,
+    "set": 1,
+    "question": "The amount of __ in a polymer can modify its __ and __ properties.",
+    "options": [
+      "plastic; thermal; mechanical",
+      "plasticizer; thermal; mechanical",
+      "plastic; electrical; chemical",
+      "plasticizer; electrical; chemical",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-007",
+    "chapter": 19,
+    "set": 1,
+    "question": "A network-polymer is __ an amorphous-polymer.",
+    "options": [
+      "softer than",
+      "more pliable than",
+      "stiffer than",
+      "more tensile than",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-008",
+    "chapter": 19,
+    "set": 1,
+    "question": "An amorphous polymer is typically __ a semi-crystalline polymer.",
+    "options": [
+      "softer than",
+      "more pliable than",
+      "stiffer than",
+      "as stiff as",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-009",
+    "chapter": 19,
+    "set": 1,
+    "question": "A lightly cross-linked polymer is typically __ a semi-crystalline polymer.",
+    "options": [
+      "less pliable than",
+      "less stiff than",
+      "as stiff as",
+      "more ductile than",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-010",
+    "chapter": 19,
+    "set": 1,
+    "question": "A stiffer polymer has a __ Young's modulus.",
+    "options": [
+      "higher",
+      "lower",
+      "same",
+      "parabolic",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-011",
+    "chapter": 19,
+    "set": 1,
+    "question": "The log modulus (E) vs Temperature curve of a typical amorphous polymer has __ different regions of behavior.",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "6",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-012",
+    "chapter": 19,
+    "set": 1,
+    "question": "The first region in the log modulus (E) vs Temperature curve of a typical amorphous polymer is the __ region.",
+    "options": [
+      "leathery",
+      "rubbery",
+      "glassy",
+      "viscous",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-013",
+    "chapter": 19,
+    "set": 1,
+    "question": "The second region in the log modulus (E) vs Temperature curve of a typical amorphous polymer is the __ region.",
+    "options": [
+      "leathery",
+      "rubbery",
+      "glassy",
+      "viscous",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-014",
+    "chapter": 19,
+    "set": 1,
+    "question": "The third region in the log modulus (E) vs Temperature curve of a typical amorphous polymer is the __ region.",
+    "options": [
+      "leathery",
+      "rubbery",
+      "glassy",
+      "viscous",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-015",
+    "chapter": 19,
+    "set": 1,
+    "question": "The fourth region in the log modulus (E) vs Temperature curve of a typical amorphous polymer is the __ region.",
+    "options": [
+      "leathery",
+      "rubbery",
+      "glassy",
+      "viscous",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-016",
+    "chapter": 19,
+    "set": 1,
+    "question": "The glass-transition temperature of a polymer is at the steep fall off in the __ region of the log modulus vs temperature curve of a polymer.",
+    "options": [
+      "glassy",
+      "leathery",
+      "rubbery",
+      "viscous",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-017",
+    "chapter": 19,
+    "set": 1,
+    "question": "In the glassy region of the log-modulus vs temperature curve of a polymer, the polymer is usually __ and __.",
+    "options": [
+      "rigid; brittle",
+      "flexible; brittle",
+      "rigid; ductile",
+      "flexible; ductile",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-018",
+    "chapter": 19,
+    "set": 1,
+    "question": "In the leathery region of the log-modulus vs temperature curve of a polymer, the polymer is usually __ and __.",
+    "options": [
+      "very stiff; brittle",
+      "less stiff; has some ductility with less strength",
+      "flexible; brittle",
+      "rigid; ductile",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-019",
+    "chapter": 19,
+    "set": 1,
+    "question": "In the rubbery region of the log-modulus vs temperature curve of a polymer, the polymer is usually __ and __.",
+    "options": [
+      "very stiff; brittle",
+      "less stiff; leathery",
+      "less stiff; rubbery and ductile",
+      "very stiff; ductile",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-020",
+    "chapter": 19,
+    "set": 1,
+    "question": "In the viscous region of the log-modulus vs temperature curve of a polymer, the polymer is usually __ and __.",
+    "options": [
+      "rigid; ductile",
+      "flexible; brittle",
+      "viscous; plastic",
+      "viscous; elastic",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-021",
+    "chapter": 19,
+    "set": 1,
+    "question": "The glassy region of the log-modulus vs temperature curve of a polymer is a __ that extends from __ to __.",
+    "options": [
+      "flat plateau; T<Tg; T=Tg",
+      "sharp cliff; T=Tg; T>Tg",
+      "upward linear slope; T=Tg; T>Tg",
+      "upward exponential curve; T<Tg; T=Tg",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-022",
+    "chapter": 19,
+    "set": 1,
+    "question": "The leathery region of the log-modulus vs temperature curve of a polymer __ from __ and then the slope __.",
+    "options": [
+      "is a plateau; T=Tm; increases",
+      "curves upward; T=Tg; increases",
+      "curves downward; T=Tg; flattens",
+      "curves downward; T>Tg; increases",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-023",
+    "chapter": 19,
+    "set": 1,
+    "question": "The rubbery region of the log-modulus vs temperature curve of a polymer has a __ slightly sloping __ beyond __.",
+    "options": [
+      "shallow; upward curve; Tg",
+      "steep; peak; Tg",
+      "deep; dip; Tm",
+      "shallow; plateau region; Tg",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-024",
+    "chapter": 19,
+    "set": 1,
+    "question": "The viscous region of the log-modulus vs temperature curve of a polymer is a __ sloping region of a __.",
+    "options": [
+      "horizontal; brittle solid",
+      "upward; ductile solid",
+      "downward; very stiff solid",
+      "upward; sticky viscoelastic fluid",
+      "downward; sticky viscoelastic fluid"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-025",
+    "chapter": 19,
+    "set": 1,
+    "question": "Polymers are formed by connecting together many __.",
+    "options": [
+      "monomers",
+      "polymers",
+      "ceramics",
+      "metallics",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-026",
+    "chapter": 19,
+    "set": 1,
+    "question": "Polymers typically have __ bonding along the length of the polymer chain.",
+    "options": [
+      "ionic",
+      "metallic",
+      "covalent",
+      "Van der Waals",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-027",
+    "chapter": 19,
+    "set": 1,
+    "question": "Polymers typically have __ bonding between the different polymer chains.",
+    "options": [
+      "ionic",
+      "metallic",
+      "covalent",
+      "Van der Waals",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-028",
+    "chapter": 19,
+    "set": 1,
+    "question": "The main categories of polymers are __ and __ polymers.",
+    "options": [
+      "1D linear chains; 3D cross-linked network",
+      "1D cross-linked network; 3D linear chains",
+      "1D linear network; 3D linear chains",
+      "2-D linear network; 1D network",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-029",
+    "chapter": 19,
+    "set": 1,
+    "question": "One-D linear chain polymers can be __ or __.",
+    "options": [
+      "crystalline; ceramic",
+      "amorphous; semi-crystalline",
+      "crystalline; amorphous",
+      "amorphous; thermoset",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s1-030",
+    "chapter": 19,
+    "set": 1,
+    "question": "Amorphous polymers are __ below Tg.",
+    "options": [
+      "ductile",
+      "flexible",
+      "brittle",
+      "crystalline",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-001",
+    "chapter": 19,
+    "set": 2,
+    "question": "In polymers, Tg is the __ temperature.",
+    "options": [
+      "gaseous transformation",
+      "glass transformation",
+      "gaseous transition",
+      "glass transition",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-002",
+    "chapter": 19,
+    "set": 2,
+    "question": "Semi-crystalline polymers are __ and __ between Tg and Tm.",
+    "options": [
+      "brittle; stiff",
+      "ductile; tough",
+      "brittle; low toughness",
+      "ductile; stiff",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-003",
+    "chapter": 19,
+    "set": 2,
+    "question": "In polymers, Tm is the __ temperature.",
+    "options": [
+      "morphing",
+      "melting",
+      "macro-polymerization",
+      "micro-polymerization",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-004",
+    "chapter": 19,
+    "set": 2,
+    "question": "Three-D cross-linked network polymers can be __ or __.",
+    "options": [
+      "thermoplastic; elastomeric",
+      "thermosetting; elastomeric",
+      "thermosetting; plastomeric",
+      "thermoplastic; plastomeric",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-005",
+    "chapter": 19,
+    "set": 2,
+    "question": "Elastomeric polymers are __ and __ cross-linked.",
+    "options": [
+      "stiff; heavily",
+      "stiff; lightly",
+      "stretchy; heavily",
+      "stretchy; lightly",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-006",
+    "chapter": 19,
+    "set": 2,
+    "question": "Thermosetting polymers have high __, __ and __.",
+    "options": [
+      "strength; stiffness; hardness",
+      "ductility; flexibility; hardness",
+      "ductility; stiffness; softness",
+      "strength; flexibility; softness",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-007",
+    "chapter": 19,
+    "set": 2,
+    "question": "Thermosetting polymers have low __ and __.",
+    "options": [
+      "ductility; high toughness",
+      "ductility; impact toughness",
+      "hardness; stiffness",
+      "hardness; high toughness",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-008",
+    "chapter": 19,
+    "set": 2,
+    "question": "The main polymerization methods are __ and __.",
+    "options": [
+      "positive; negative",
+      "thermoset; thermoplastic",
+      "addition; subtraction",
+      "condensation; addition",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-009",
+    "chapter": 19,
+    "set": 2,
+    "question": "Addition polymers are also __ polymers.",
+    "options": [
+      "condensation",
+      "positive",
+      "negative",
+      "bound radical",
+      "free radical"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-010",
+    "chapter": 19,
+    "set": 2,
+    "question": "Condensation polymers are also __ polymers.",
+    "options": [
+      "addition",
+      "stepwise",
+      "free radical",
+      "positive",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-011",
+    "chapter": 19,
+    "set": 2,
+    "question": "Addition polymers include __, __ and __.",
+    "options": [
+      "amides; esters; epoxy",
+      "vinyls; vinylidene; epoxy",
+      "vinyls; vinylidene; dienes",
+      "amides; esters; metals",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-012",
+    "chapter": 19,
+    "set": 2,
+    "question": "Condensation polymers include __, __, __ and __.",
+    "options": [
+      "amides; esters; epoxy; phenolics",
+      "vinyls; vinylidene; dienes; polydienes",
+      "vinyls; vinylidene; dienes; metals",
+      "amides; esters; metals; phenolics",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-013",
+    "chapter": 19,
+    "set": 2,
+    "question": "Polyvinyl polymers are used for plastic __.",
+    "options": [
+      "grocery bags",
+      "pipes",
+      "chairs",
+      "plexiglass picture frames",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-014",
+    "chapter": 19,
+    "set": 2,
+    "question": "Polyvinyl-chloride polymers are used for plastic __.",
+    "options": [
+      "grocery bags",
+      "pipes",
+      "chairs",
+      "plexiglass picture frames",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-015",
+    "chapter": 19,
+    "set": 2,
+    "question": "Polyvinyl-methyl-group polymers are used for plastic __.",
+    "options": [
+      "grocery bags",
+      "pipes",
+      "chairs",
+      "plexiglass picture frames",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-016",
+    "chapter": 19,
+    "set": 2,
+    "question": "Polyvinylidene polymers are used for __.",
+    "options": [
+      "grocery bags",
+      "pipes",
+      "chairs",
+      "plexiglass picture frames",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-017",
+    "chapter": 19,
+    "set": 2,
+    "question": "Poly-diene polymers are used for __.",
+    "options": [
+      "rubber gloves",
+      "car tires",
+      "Teflon coatings for cookware",
+      "parachutes",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-018",
+    "chapter": 19,
+    "set": 2,
+    "question": "Poly-diene-methyl-group polymers are used for __.",
+    "options": [
+      "rubber gloves",
+      "car tires",
+      "Teflon coatings for cookware",
+      "parachutes",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-019",
+    "chapter": 19,
+    "set": 2,
+    "question": "Addition polymers with -CF2-CF2 groups are used for __.",
+    "options": [
+      "rubber gloves",
+      "car tires",
+      "Teflon coatings for cookware",
+      "parachutes",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-020",
+    "chapter": 19,
+    "set": 2,
+    "question": "Condensation polyamide polymers are used for polymer __.",
+    "options": [
+      "rubber gloves",
+      "car tires",
+      "Teflon coatings for cookware",
+      "parachutes",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-021",
+    "chapter": 19,
+    "set": 2,
+    "question": "Condensation polyester polymers are used for plastic __.",
+    "options": [
+      "rubber gloves",
+      "car tires",
+      "water bottles",
+      "parachutes",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-022",
+    "chapter": 19,
+    "set": 2,
+    "question": "Condensation epoxy polymers are used for __.",
+    "options": [
+      "billiard balls",
+      "parachutes",
+      "water bottles",
+      "bicycle parts",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-023",
+    "chapter": 19,
+    "set": 2,
+    "question": "Condensation polyphenolic polymers are used for __.",
+    "options": [
+      "billiard balls",
+      "parachutes",
+      "water bottles",
+      "bicycle parts",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-024",
+    "chapter": 19,
+    "set": 2,
+    "question": "Thermoset polymers typically have __ fracture strength compared to amorphous polymers.",
+    "options": [
+      "higher",
+      "lower",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-025",
+    "chapter": 19,
+    "set": 2,
+    "question": "Thermoset polymers typically have __ Young's modulus compared to amorphous polymers.",
+    "options": [
+      "higher",
+      "lower",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-026",
+    "chapter": 19,
+    "set": 2,
+    "question": "Amorphous polymers typically have __ fracture strength compared to semi-crystalline polymers.",
+    "options": [
+      "higher",
+      "lower",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-027",
+    "chapter": 19,
+    "set": 2,
+    "question": "Amorphous polymers typically have __ Young's modulus compared to semi-crystalline polymers.",
+    "options": [
+      "higher",
+      "lower",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-028",
+    "chapter": 19,
+    "set": 2,
+    "question": "Semi-crystalline polymers typically have __ Young's modulus compared to elastomeric polymers.",
+    "options": [
+      "higher",
+      "lower",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-029",
+    "chapter": 19,
+    "set": 2,
+    "question": "Semi-crystalline polymers typically have __ fracture strength compared to elastomeric polymers.",
+    "options": [
+      "higher",
+      "lower",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s2-030",
+    "chapter": 19,
+    "set": 2,
+    "question": "When we add side groups to a polymer backbone chain, we increase __ in the polymer.",
+    "options": [
+      "steric flexibility",
+      "steric hindrance",
+      "steric ductility",
+      "steria",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s3-001",
+    "chapter": 19,
+    "set": 3,
+    "question": "The larger the side-group that is added to the polymer, the __ the steric hindrance.",
+    "options": [
+      "more",
+      "less",
+      "same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s3-003",
+    "chapter": 19,
+    "set": 3,
+    "question": "Increasing the size of the side-groups in a polymer __ the glass-transition temperature of the polymer.",
+    "options": [
+      "decreases",
+      "increases",
+      "maintains",
+      "makes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s3-004",
+    "chapter": 19,
+    "set": 3,
+    "question": "Polyethylene has a side group of hydrogen. Polypropylene has a side group of CH3. As a result, polyethylene has a Tg that is __ compared to that of polypropylene.",
+    "options": [
+      "higher",
+      "lower",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch19-s3-008",
+    "chapter": 19,
+    "set": 3,
+    "question": "As the strain-rate (that a polymer is subjected to) increases, the glass-transition temperature __.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
