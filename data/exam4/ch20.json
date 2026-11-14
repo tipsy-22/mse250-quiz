@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "ch20-s1-001",
+    "chapter": 20,
+    "set": 1,
+    "question": "Different materials have different __, __ and __.",
+    "options": [
+      "resistance; resistivity; kinds of electrons",
+      "resistance; resistivity; electrical conductivity",
+      "kinds of protons; resistivity; electrical conductivity",
+      "resistance; resistors; electrical conductivity",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-002",
+    "chapter": 20,
+    "set": 1,
+    "question": "The electronic band structure of a material affects its __.",
+    "options": [
+      "electrical conductivity",
+      "mechanical conductivity",
+      "mechanical properties",
+      "chemical properties",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-003",
+    "chapter": 20,
+    "set": 1,
+    "question": "Based on electrical conductivity, materials can be classified into __, __ and __.",
+    "options": [
+      "electrons; protons; neutrons",
+      "polymers; metals; ceramics",
+      "conductors; semiconductors; insulators",
+      "communicators; transmitters; conductors",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-004",
+    "chapter": 20,
+    "set": 1,
+    "question": "Metal conductivity is affected by __, __ and __.",
+    "options": [
+      "impurities; volume; deformation",
+      "impurities; temperature; deformation",
+      "mass; temperature; deformation",
+      "impurities; atomic weight; deformation",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-005",
+    "chapter": 20,
+    "set": 1,
+    "question": "Semiconductor conductivity is affected by __ and __.",
+    "options": [
+      "impurities; temperature",
+      "impurities; mass",
+      "impurities; atomic weight",
+      "atomic volume; temperature",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-006",
+    "chapter": 20,
+    "set": 1,
+    "question": "The first semiconductor transistor was created in __.",
+    "options": [
+      "1847",
+      "1747",
+      "1947",
+      "2017",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-007",
+    "chapter": 20,
+    "set": 1,
+    "question": "The first semiconductor integrated circuit was created in __.",
+    "options": [
+      "1858",
+      "1758",
+      "2018",
+      "1958",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-008",
+    "chapter": 20,
+    "set": 1,
+    "question": "Ohm's law describes __.",
+    "options": [
+      "electrical conduction",
+      "resistance conduction",
+      "thermal conduction",
+      "magnetic conduction",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-009",
+    "chapter": 20,
+    "set": 1,
+    "question": "Ohm's law states that V = __, where V is the voltage, I is the current, and R is the resistance of the resistor.",
+    "options": [
+      "I/R",
+      "I*R",
+      "I+R",
+      "I-R",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-010",
+    "chapter": 20,
+    "set": 1,
+    "question": "Charge is measured in units of __.",
+    "options": [
+      "coulombs",
+      "ohms",
+      "amperes",
+      "volts",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-011",
+    "chapter": 20,
+    "set": 1,
+    "question": "Voltage is measured in units of __.",
+    "options": [
+      "coulombs",
+      "ohms",
+      "amperes",
+      "volts",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-012",
+    "chapter": 20,
+    "set": 1,
+    "question": "Voltage is related to energy by the expression, volts = __ of charge.",
+    "options": [
+      "joule * coulomb",
+      "joule/ coulomb",
+      "joule + coulomb",
+      "joule - coulomb",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-013",
+    "chapter": 20,
+    "set": 1,
+    "question": "Current is measured in units of __.",
+    "options": [
+      "coulombs",
+      "ohms",
+      "amperes",
+      "volts",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-014",
+    "chapter": 20,
+    "set": 1,
+    "question": "One ampere is the flow of one __ of charge per second.",
+    "options": [
+      "Coulomb",
+      "Joule",
+      "ampere",
+      "volte",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-015",
+    "chapter": 20,
+    "set": 1,
+    "question": "Resistance is measured in units of __.",
+    "options": [
+      "coulombs",
+      "ohms",
+      "amperes",
+      "volts",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-016",
+    "chapter": 20,
+    "set": 1,
+    "question": "A voltage of 10 volts is applied across a 2 ohm resistor. What is the value of the current that flows across that resistor? __ amperes.",
+    "options": [
+      "20",
+      "5",
+      "12",
+      "8",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-017",
+    "chapter": 20,
+    "set": 1,
+    "question": "Resistivity is a __ property that is __ sample size and geometry.",
+    "options": [
+      "device; dependent on",
+      "device; independent of",
+      "material; independent of",
+      "material; dependent on",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-018",
+    "chapter": 20,
+    "set": 1,
+    "question": "The resistivity of a material can be calculated by the expression, rho = __, where rho is the resistivity, R is the resistance, A is the cross-sectional area of the current flow, and L is the path-length of the current flow.",
+    "options": [
+      "R*A*L",
+      "R*A/L",
+      "R/(A*L)",
+      "R/(A/L)",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-019",
+    "chapter": 20,
+    "set": 1,
+    "question": "The resistance of a resistor can be calculated by the expression, R = __, where rho is the resistivity of the material, R is the resistance, A is the cross-sectional area, and L is the length of the resistor.",
+    "options": [
+      "rho*L*A",
+      "rho/(L/A)",
+      "rho*L/A",
+      "rho-(L/A)",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-020",
+    "chapter": 20,
+    "set": 1,
+    "question": "The conductivity of a material can be calculated by the expression, sigma = __, where sigma is the conductivity and rho is the resistivity of the material.",
+    "options": [
+      "rho",
+      "rho^2",
+      "1/rho^2",
+      "1/rho",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-021",
+    "chapter": 20,
+    "set": 1,
+    "question": "The conductivity of a material is __ proportional to __ resistivity of the material.",
+    "options": [
+      "directly; the square of the",
+      "directly; the",
+      "inversely; the",
+      "inversely; the square of the",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-022",
+    "chapter": 20,
+    "set": 1,
+    "question": "The conductivity of a material can be calculated by the expression, sigma = n*q*mu, where n is the __, q is the __, and mu is the __.",
+    "options": [
+      "number of atoms; quotient; muon ratio",
+      "atomic number; quantum number; number of muons",
+      "charge carriers/volume; charge/carrier; mobility of the carriers",
+      "charge carriers/mass; carriers/charge; carrier mobility",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-023",
+    "chapter": 20,
+    "set": 1,
+    "question": "The mobility of a charge carrier is its __ per unit __.",
+    "options": [
+      "velocity; mass",
+      "velocity; charge",
+      "velocity; electric field",
+      "momentum; charge",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-024",
+    "chapter": 20,
+    "set": 1,
+    "question": "The mobility of a charge carrier is its __ divided by the __.",
+    "options": [
+      "velocity; mass",
+      "velocity; charge",
+      "velocity; electric field",
+      "momentum; charge",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-025",
+    "chapter": 20,
+    "set": 1,
+    "question": "Carrier mobility is expressed in units of __.",
+    "options": [
+      "V.second/m",
+      "m2/V.second",
+      "V.second/m^2",
+      "m/V.second",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-026",
+    "chapter": 20,
+    "set": 1,
+    "question": "Based on electrical conductivity, materials can be classified as __, __ and __.",
+    "options": [
+      "metals; polymers; ceramics",
+      "conductors; insulators; semiconductors",
+      "metals; insulators; semiconductors",
+      "metals; ceramics; semiconductors",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-027",
+    "chapter": 20,
+    "set": 1,
+    "question": "Metals are typically electrical __.",
+    "options": [
+      "conductors",
+      "insulators",
+      "semiconductors",
+      "superconductors",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-028",
+    "chapter": 20,
+    "set": 1,
+    "question": "Silicon, Germanium, and GaAs are electrical __.",
+    "options": [
+      "metals",
+      "semiconductors",
+      "conductors",
+      "insulators",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-029",
+    "chapter": 20,
+    "set": 1,
+    "question": "Ceramics are typically electrical __.",
+    "options": [
+      "metals",
+      "semiconductors",
+      "conductors",
+      "insulators",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s1-030",
+    "chapter": 20,
+    "set": 1,
+    "question": "Polymers are typically electrical __.",
+    "options": [
+      "metals",
+      "semiconductors",
+      "conductors",
+      "insulators",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-001",
+    "chapter": 20,
+    "set": 2,
+    "question": "Silver, Copper and iron are __ and so they are electrical __.",
+    "options": [
+      "ceramics; conductors",
+      "metals; conductors",
+      "metals; semiconductors",
+      "polymers; insulators",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-002",
+    "chapter": 20,
+    "set": 2,
+    "question": "Silicon and Germanium are examples of __.",
+    "options": [
+      "metals",
+      "semiconductors",
+      "conductors",
+      "insulators",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-003",
+    "chapter": 20,
+    "set": 2,
+    "question": "Soda-lime glass, concrete and aluminum oxide are examples of __.",
+    "options": [
+      "ceramics",
+      "metals",
+      "polymers",
+      "glasses",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-004",
+    "chapter": 20,
+    "set": 2,
+    "question": "Polystyrene and polyethylene are examples of __.",
+    "options": [
+      "ceramics",
+      "metals",
+      "polymers",
+      "glasses",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-005",
+    "chapter": 20,
+    "set": 2,
+    "question": "Soda-lime glass is an electrical __.",
+    "options": [
+      "conductor",
+      "semiconductor",
+      "insulator",
+      "superconductor",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-006",
+    "chapter": 20,
+    "set": 2,
+    "question": "Aluminum is an electrical __.",
+    "options": [
+      "conductor",
+      "semiconductor",
+      "insulator",
+      "superconductor",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-007",
+    "chapter": 20,
+    "set": 2,
+    "question": "Aluminum-oxide is an electrical __.",
+    "options": [
+      "conductor",
+      "semiconductor",
+      "insulator",
+      "superconductor",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-008",
+    "chapter": 20,
+    "set": 2,
+    "question": "Polyethylene is an electrical __.",
+    "options": [
+      "conductor",
+      "semiconductor",
+      "insulator",
+      "superconductor",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-009",
+    "chapter": 20,
+    "set": 2,
+    "question": "The resistivity of a metal __ with increasing temperature.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-010",
+    "chapter": 20,
+    "set": 2,
+    "question": "The conductivity of a metal __ with increasing temperature.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-011",
+    "chapter": 20,
+    "set": 2,
+    "question": "The resistivity of a semiconductor __ with increasing temperature.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-012",
+    "chapter": 20,
+    "set": 2,
+    "question": "The conductivity of a semiconductor __ with increasing temperature.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-013",
+    "chapter": 20,
+    "set": 2,
+    "question": "In the band-structure model for conductivity, the topmost band of the atoms that is filled with electrons is the __ band.",
+    "options": [
+      "conduction",
+      "valence",
+      "insulating",
+      "metallic",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-014",
+    "chapter": 20,
+    "set": 2,
+    "question": "In the band-structure model for conductivity, the bottom-most band of the atoms that is empty of electrons is the __ band.",
+    "options": [
+      "conduction",
+      "valence",
+      "insulating",
+      "metallic",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-015",
+    "chapter": 20,
+    "set": 2,
+    "question": "In the band-structure model for conductivity, there are __ configurations for the conduction and valence bands in a given material.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-016",
+    "chapter": 20,
+    "set": 2,
+    "question": "The band-structure model indicates that materials can have band-configurations with __ bandgap, a bandgap between __, __ bandgap or __ bandgap.",
+    "options": [
+      "a large; empty states; a small; an overlapping",
+      "an infinite; empty states; a zero; an overlapping",
+      "a large; filled states; a zero; an infinite",
+      "an infinite; filled states; a small; an overlapping",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-017",
+    "chapter": 20,
+    "set": 2,
+    "question": "Conductors have conductivities of about __ /(ohm.m).",
+    "options": [
+      "7",
+      "1E7",
+      "17",
+      "1E70",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-018",
+    "chapter": 20,
+    "set": 2,
+    "question": "Semiconductors have conductivities of about __ to __ /(ohm.m).",
+    "options": [
+      "1E4; 1E6",
+      "1E-6; 1E4",
+      "4; 6",
+      "1E40; 1E60",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-019",
+    "chapter": 20,
+    "set": 2,
+    "question": "Insulators have conductivities of about __ to __ /(ohm.m).",
+    "options": [
+      "1E10; 1E20",
+      "10; 20",
+      "1E-100; 1E-200",
+      "1E-10; 1E-20",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-020",
+    "chapter": 20,
+    "set": 2,
+    "question": "In metals, __ electrons contribute to electrical conduction.",
+    "options": [
+      "delocalized valence",
+      "localized valence",
+      "localized conduction",
+      "delocalized conduction",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-021",
+    "chapter": 20,
+    "set": 2,
+    "question": "As the temperature of a metal increases, its conductivity __.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-022",
+    "chapter": 20,
+    "set": 2,
+    "question": "As the cold-working of a metal is increased, its conductivity __.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-023",
+    "chapter": 20,
+    "set": 2,
+    "question": "As the impurities in a metal are increased, its conductivity __.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-024",
+    "chapter": 20,
+    "set": 2,
+    "question": "Higher temperature __ the number of scattering sites for electrons as they move through a metal.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-025",
+    "chapter": 20,
+    "set": 2,
+    "question": "Defects and impurities in a metal act as __ sites for electrons as the electrons move through a metal.",
+    "options": [
+      "accelerating",
+      "scattering",
+      "creating",
+      "destroying",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-026",
+    "chapter": 20,
+    "set": 2,
+    "question": "Metals have __ bandgap.",
+    "options": [
+      "a very large",
+      "no",
+      "a small",
+      "an infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-027",
+    "chapter": 20,
+    "set": 2,
+    "question": "Semiconductors have __ bandgap.",
+    "options": [
+      "a very large",
+      "no",
+      "a small",
+      "an infinite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-028",
+    "chapter": 20,
+    "set": 2,
+    "question": "In a semiconductor, for an electron to conduct, it must acquire enough __ for it to cross the forbidden energy-gap between the __ and __ bands.",
+    "options": [
+      "momentum; insulating; conduction",
+      "energy; valence; conduction",
+      "momentum; valence; conduction",
+      "energy; insulating; semiconducting",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-029",
+    "chapter": 20,
+    "set": 2,
+    "question": "In a semiconductor, as the temperature is increased, the conductivity __.",
+    "options": [
+      "decreases",
+      "stays the same",
+      "increases",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s2-030",
+    "chapter": 20,
+    "set": 2,
+    "question": "In a semiconductor, as the temperature is increased, the resistivity __.",
+    "options": [
+      "decreases",
+      "stays the same",
+      "increases",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s3-001",
+    "chapter": 20,
+    "set": 3,
+    "question": "In a semiconductor, increasing temperatures can give the electrons the extra __ needed to cross the __. This results in the formation of __ pairs that can __.",
+    "options": [
+      "momentum; bandgap; electron-proton; conduct",
+      "momentum; valence band; electron-hole; semiconduct",
+      "energy; bandgap; electron-hole; conduct",
+      "energy; valence band; electron-proton; semiconduct",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s3-002",
+    "chapter": 20,
+    "set": 3,
+    "question": "Semiconductors can be __ or __ semiconductors.",
+    "options": [
+      "intrinsic; extrinsic",
+      "conducting; insulating",
+      "matrix; impurity",
+      "intrinsic; insulating",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s3-014",
+    "chapter": 20,
+    "set": 3,
+    "question": "In the band-structure representation of a semiconductor, at the __ interatomic __, there is a small __ band gap.",
+    "options": [
+      "non-equilibrium; spacing; energy",
+      "non-equilibrium; mass; momentum",
+      "equilibrium; spacing; energy",
+      "equilibrium; mass; momentum",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch20-s3-016",
+    "chapter": 20,
+    "set": 3,
+    "question": "Lithium has __ electrons in its first shell, and __ electron in its outermost shell, which is the __ shell.",
+    "options": [
+      "2; 2; second",
+      "2; 1; second",
+      "2; 1; third",
+      "2; 2; third",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
