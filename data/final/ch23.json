@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "ch23-s1-001",
+    "chapter": 23,
+    "set": 1,
+    "question": "Different types of ceramics have __ applications based on their __ properties.",
+    "options": [
+      "different; different",
+      "identical; different",
+      "different; identical",
+      "identical; identical metallic",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-002",
+    "chapter": 23,
+    "set": 1,
+    "question": "The processing of ceramics is __ that of metals, in part because of their __.",
+    "options": [
+      "the same as; masses",
+      "different from; properties",
+      "the same as; properties",
+      "different from; volumes",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-003",
+    "chapter": 23,
+    "set": 1,
+    "question": "The mechanical properties of ceramics are __ those of metals.",
+    "options": [
+      "the same as",
+      "better than",
+      "different from",
+      "worse than",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-004",
+    "chapter": 23,
+    "set": 1,
+    "question": "Atomic bonding in ceramics can be __ in character.",
+    "options": [
+      "only ionic",
+      "only covalent",
+      "ionic and van der Waals",
+      "ionic and/or covalent",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-005",
+    "chapter": 23,
+    "set": 1,
+    "question": "The % iconicity of a ceramic __ with increasing difference in __ of the atoms in the ceramic.",
+    "options": [
+      "decreases; electronegativity",
+      "increases; radii",
+      "decreases; radii",
+      "increases; nuclear levels",
+      "increases; electronegativity"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-006",
+    "chapter": 23,
+    "set": 1,
+    "question": "The electronegativity of Ca is 1.0, whereas that of Fluorine is 4.0. So, the difference in electronegativity between the two ions is large. As a result, the degree of ionic character in CaF2 is __.",
+    "options": [
+      "large",
+      "small",
+      "infinite",
+      "zero",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-007",
+    "chapter": 23,
+    "set": 1,
+    "question": "The electronegativity of silicon is 1.8, whereas that of carbon is 2.5. So, the difference in electronegativity between the two ions is small. As a result, the degree of ionic character in SiC is __.",
+    "options": [
+      "large",
+      "small",
+      "infinite",
+      "zero",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-008",
+    "chapter": 23,
+    "set": 1,
+    "question": "The key factors that determine the crystal structure of a ceramic include the __ of the ions, and the maintenance of __.",
+    "options": [
+      "relative sizes; charge neutrality",
+      "nuclear charges; nuclear parity",
+      "electronic charges; electronic parity",
+      "relative sizes; electronic parity",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-009",
+    "chapter": 23,
+    "set": 1,
+    "question": "In a ceramic, the relative __ of the cation and anion determine whether the structure that is formed is __.",
+    "options": [
+      "strengths; stable",
+      "strengths; unstable",
+      "sizes; stable",
+      "electronegativities; unstable",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-010",
+    "chapter": 23,
+    "set": 1,
+    "question": "If the positive ion in a ceramic is much smaller than the negative ion in the ceramic, the resulting ceramic structure is __.",
+    "options": [
+      "stable",
+      "metastable",
+      "hypostable",
+      "unstable",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-011",
+    "chapter": 23,
+    "set": 1,
+    "question": "If the positive ion in a ceramic is much smaller than the interstitial space between the negative ions in the ceramic, the resulting ceramic structure is __.",
+    "options": [
+      "stable",
+      "metastable",
+      "hypostable",
+      "unstable",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-012",
+    "chapter": 23,
+    "set": 1,
+    "question": "If the positive ion in a ceramic is of the same size as the interstitial space between the negative ions in the ceramic, the resulting ceramic structure is __.",
+    "options": [
+      "stable",
+      "metastable",
+      "hypostable",
+      "unstable",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-013",
+    "chapter": 23,
+    "set": 1,
+    "question": "If the positive ion in a ceramic is of the slightly larger than the interstitial space between the negative ions in the ceramic, the resulting ceramic structure is __.",
+    "options": [
+      "stable",
+      "metastable",
+      "hypostable",
+      "unstable",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-014",
+    "chapter": 23,
+    "set": 1,
+    "question": "The cation is the __ charged ion in a ceramic.",
+    "options": [
+      "positively",
+      "negatively",
+      "neutrally",
+      "infinitely",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-015",
+    "chapter": 23,
+    "set": 1,
+    "question": "The anion is the __ charged ion in a ceramic.",
+    "options": [
+      "positively",
+      "negatively",
+      "neutrally",
+      "infinitely",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-016",
+    "chapter": 23,
+    "set": 1,
+    "question": "In CaF2, the cation is __.",
+    "options": [
+      "Ca",
+      "F",
+      "C",
+      "H",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-017",
+    "chapter": 23,
+    "set": 1,
+    "question": "In CaF2, the anion is __.",
+    "options": [
+      "Ca",
+      "F",
+      "C",
+      "H",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-018",
+    "chapter": 23,
+    "set": 1,
+    "question": "The charge state of Ca in CaF2 is __.",
+    "options": [
+      "Ca+",
+      "Ca2+",
+      "Ca-",
+      "Ca2-",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-019",
+    "chapter": 23,
+    "set": 1,
+    "question": "The charge state of F in CaF2 is __.",
+    "options": [
+      "F-",
+      "F+",
+      "F2-",
+      "F2+",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-020",
+    "chapter": 23,
+    "set": 1,
+    "question": "The net charge in a ceramic unit cell should be __.",
+    "options": [
+      "positive",
+      "negative",
+      "zero",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-021",
+    "chapter": 23,
+    "set": 1,
+    "question": "The maintenance of charge neutrality (in a ceramic) is reflected in the __ formula __ of the ceramic, where m and p values are adjusted to achieve __.",
+    "options": [
+      "mechanical; XmAp; electronic parity",
+      "electrical; XmAp; charge neutrality",
+      "magnetic; AmXp; nuclear parity",
+      "chemical; AmXp; charge neutrality",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-022",
+    "chapter": 23,
+    "set": 1,
+    "question": "The coordination number is the number of __ that surround a cation, to form a _ structure in a ceramic.",
+    "options": [
+      "anions; stable",
+      "cations; stable",
+      "anions; unstable",
+      "cations; unstable",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-023",
+    "chapter": 23,
+    "set": 1,
+    "question": "The coordination number __ as the ratio of the ionic radius of the cation to the ionic radius of the anion increases.",
+    "options": [
+      "decreases",
+      "increases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-024",
+    "chapter": 23,
+    "set": 1,
+    "question": "If Rc/Ra <0.155 in a ceramic (where Rc = ionic radius of the cation, and Ra = ionic radius of the anion), the coordination number of the ceramic is __.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-025",
+    "chapter": 23,
+    "set": 1,
+    "question": "If Rc/Ra is between 0.155 and 0.225 in a ceramic (where Rc = ionic radius of the cation, and Ra = ionic radius of the anion), the coordination number of the ceramic is __.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-026",
+    "chapter": 23,
+    "set": 1,
+    "question": "If Rc/Ra is between 0.225 and 0.414 in a ceramic (where Rc = ionic radius of the cation, and Ra = ionic radius of the anion), the coordination number of the ceramic is __.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-027",
+    "chapter": 23,
+    "set": 1,
+    "question": "If Rc/Ra is between 0.414 and 0.732 in a ceramic (where Rc = ionic radius of the cation, and Ra = ionic radius of the anion), the coordination number of the ceramic is __.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-028",
+    "chapter": 23,
+    "set": 1,
+    "question": "If Rc/Ra is between 0.732 and 1.0 in a ceramic (where Rc = ionic radius of the cation, and Ra = ionic radius of the anion), the coordination number of the ceramic is __.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-029",
+    "chapter": 23,
+    "set": 1,
+    "question": "If the coordination number of a ceramic compound is 2, the cations and the anion arrange themselves in a __ form.",
+    "options": [
+      "linear",
+      "triangular",
+      "tetrahedral",
+      "octahedral",
+      "cubic"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s1-030",
+    "chapter": 23,
+    "set": 1,
+    "question": "If the coordination number of a ceramic compound is 3, the cations and the anion arrange themselves in a __ form.",
+    "options": [
+      "linear",
+      "triangular",
+      "tetrahedral",
+      "octahedral",
+      "cubic"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-001",
+    "chapter": 23,
+    "set": 2,
+    "question": "If the coordination number of a ceramic compound is 4, the cations and the anion arrange themselves in a __ form.",
+    "options": [
+      "linear",
+      "triangular",
+      "tetrahedral",
+      "octahedral",
+      "cubic"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-002",
+    "chapter": 23,
+    "set": 2,
+    "question": "If the coordination number of a ceramic compound is 6, the cations and the anion arrange themselves in a __ form.",
+    "options": [
+      "linear",
+      "triangular",
+      "tetrahedral",
+      "octahedral",
+      "cubic"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-003",
+    "chapter": 23,
+    "set": 2,
+    "question": "If the coordination number of a ceramic compound is 7, the cations and the anion arrange themselves in a __ form.",
+    "options": [
+      "linear",
+      "triangular",
+      "tetrahedral",
+      "octahedral",
+      "cubic"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-004",
+    "chapter": 23,
+    "set": 2,
+    "question": "A ceramic with a tetrahedral arrangement of atoms, and a coordination number of 4, is __ with the __ structure.",
+    "options": [
+      "Si; diamond cubic",
+      "ZnS; zinc blende",
+      "NaCl; rock salt",
+      "CsCl; cesium chloride",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-005",
+    "chapter": 23,
+    "set": 2,
+    "question": "A ceramic with an octahedral arrangement of atoms, and a coordination number of 6, is __ with the __ structure.",
+    "options": [
+      "Si; diamond cubic",
+      "ZnS; zinc blende",
+      "NaCl; rock salt",
+      "CsCl; cesium chloride",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-006",
+    "chapter": 23,
+    "set": 2,
+    "question": "A ceramic with a cubic arrangement of atoms, and a coordination number of 8, is __ with the __ structure.",
+    "options": [
+      "Si; diamond cubic",
+      "ZnS; zinc blende",
+      "NaCl; rock salt",
+      "CsCl; cesium chloride",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-007",
+    "chapter": 23,
+    "set": 2,
+    "question": "NaCl and MgO have the __ crystal structure.",
+    "options": [
+      "diamond cubic",
+      "rock salt",
+      "FCC",
+      "BCC",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-008",
+    "chapter": 23,
+    "set": 2,
+    "question": "In NaCl, the ionic radius of sodium (RNa) is 0.102 nm, and the ionic radius of chlorine (RCl) is 0.181 nm. So, the ratio RNa/RCl is 0.564. Therefore, the coordination number is __ and the atoms arrange themselves in a __ form.",
+    "options": [
+      "2; linear",
+      "3; triangular",
+      "6; octahedral",
+      "4; cubic",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-009",
+    "chapter": 23,
+    "set": 2,
+    "question": "In NaCl, the ionic radius of sodium (RNa) is 0.102 nm, and the ionic radius of chlorine (RCl) is 0.181 nm. As a result, the cations (Na+) prefer __ sites.",
+    "options": [
+      "linear",
+      "triangular",
+      "tetrahedral",
+      "octahedral",
+      "cubic"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-010",
+    "chapter": 23,
+    "set": 2,
+    "question": "What is the cation and cation charge state in FeO?",
+    "options": [
+      "Fe; Fe+",
+      "Fe; Fe2+",
+      "O; O+",
+      "O; O2+",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-011",
+    "chapter": 23,
+    "set": 2,
+    "question": "What is the anion and anion charge state in FeO?",
+    "options": [
+      "O; O-",
+      "O; O2-",
+      "Fe; Fe+",
+      "Fe; Fe2+",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-012",
+    "chapter": 23,
+    "set": 2,
+    "question": "The ionic radius of Fe2+ is 0.077 nm, and that of O2- is 0.140 nm. So, the ratio of the Rcation/Ranion = 0.550. Based on this ratio, what is the coordination number in this ceramic?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-013",
+    "chapter": 23,
+    "set": 2,
+    "question": "The coordination number of FeO is 6. Based on this coordination number, what is the crystal structure of FeO? __ crystal structure.",
+    "options": [
+      "NaCl",
+      "CsCl",
+      "diamond cubic",
+      "FCC",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-014",
+    "chapter": 23,
+    "set": 2,
+    "question": "MgO has a coordination number of 6. So, each Mg2+ atom has __ neighboring __ atoms.",
+    "options": [
+      "2; magnesium",
+      "6; oxygen",
+      "4; magnesium",
+      "2; oxygen",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-015",
+    "chapter": 23,
+    "set": 2,
+    "question": "The NaCl crystal structure is also called the __ crystal structure.",
+    "options": [
+      "AX",
+      "CsCl",
+      "MgO",
+      "Perovskite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-016",
+    "chapter": 23,
+    "set": 2,
+    "question": "The ABX3 crystal structure is also called the __ structure.",
+    "options": [
+      "NaCl",
+      "CsCl",
+      "MgO",
+      "Perovskite",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-017",
+    "chapter": 23,
+    "set": 2,
+    "question": "An example of a ceramic with a Perovskite structure is __.",
+    "options": [
+      "NaCl",
+      "CsCl",
+      "BaTiO3",
+      "MgO",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-018",
+    "chapter": 23,
+    "set": 2,
+    "question": "In BaTiO3, Ti has a charge state of __, Ba has a charge state of __, and oxygen has a charge state of __.",
+    "options": [
+      "1+; 1+; 3-",
+      "4+; 2+; 2+",
+      "4-; 2-; 2+",
+      "4+; 2+; 2-",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-019",
+    "chapter": 23,
+    "set": 2,
+    "question": "A polymorphic ceramic can have several different __.",
+    "options": [
+      "kinds of protons and neutrons",
+      "crystal-structures",
+      "[001] directions",
+      "(111) planes",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-020",
+    "chapter": 23,
+    "set": 2,
+    "question": "Diamond has __ bonding of carbon.",
+    "options": [
+      "tetrahedral",
+      "octahedral",
+      "hexagonal",
+      "cubic",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-021",
+    "chapter": 23,
+    "set": 2,
+    "question": "The hardest material known is __.",
+    "options": [
+      "talc",
+      "glass",
+      "diamond",
+      "steel",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-022",
+    "chapter": 23,
+    "set": 2,
+    "question": "Diamond has __ thermal conductivity.",
+    "options": [
+      "low",
+      "high",
+      "intermediate",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-023",
+    "chapter": 23,
+    "set": 2,
+    "question": "Large single crystals of diamond are used as __.",
+    "options": [
+      "abrasives",
+      "cutting knives",
+      "grinding plates",
+      "gems",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-024",
+    "chapter": 23,
+    "set": 2,
+    "question": "Small crystals of diamond are used for __ and __.",
+    "options": [
+      "gems; grinding",
+      "grinding; cutting",
+      "cutting; cookware",
+      "laser pointers; semiconductors",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-025",
+    "chapter": 23,
+    "set": 2,
+    "question": "Die blanks (for extrusion or drawing of metal wires) need __ properties.",
+    "options": [
+      "ductile",
+      "flexible",
+      "wear resistant",
+      "creep",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-026",
+    "chapter": 23,
+    "set": 2,
+    "question": "The surfaces of die blanks are often made with a __ layer of __.",
+    "options": [
+      "4 mm; single-crystal diamond",
+      "4 micron; polycrystalline diamond",
+      "4 mm; single-crystal steel",
+      "4 micron; polycrystalline steel",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-027",
+    "chapter": 23,
+    "set": 2,
+    "question": "Ceramics can be used for __, __ and __.",
+    "options": [
+      "electrical wires; cutting tools; ductile devices",
+      "die blanks; cutting tools; sensors",
+      "ductile devices; high-density magnets; sensors",
+      "die blanks; ductile devices; semiconductors",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-028",
+    "chapter": 23,
+    "set": 2,
+    "question": "Polycrystalline diamonds in a __ or __ matrix are used for tools that are used for __ glass, carbides and ceramics.",
+    "options": [
+      "ceramic; resin; laser ablation of",
+      "wood; polymer; grinding",
+      "polymer; resin; laser ablation of",
+      "metal; resin; grinding",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-029",
+    "chapter": 23,
+    "set": 2,
+    "question": "Polycrystalline diamonds in a __ or __ matrix are used for tools that are used for __ Si wafers.",
+    "options": [
+      "ceramic; resin; laser ablation of",
+      "wood; polymer; grinding",
+      "metal; resin; cutting",
+      "polymer; resin; laser ablation of",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch23-s2-030",
+    "chapter": 23,
+    "set": 2,
+    "question": "The ceramic __ can be used as an __ sensor.",
+    "options": [
+      "GaAs; infrared",
+      "ZrO2; oxygen",
+      "Si; metallic",
+      "Fe; magnetic",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
