@@ -1,0 +1,1081 @@
+[
+  {
+    "id": "ch21-s1-001",
+    "chapter": 21,
+    "set": 1,
+    "question": "The band structure helps us to explain why impurities make the conductivity go __ for metals and __ for semiconductors.",
+    "options": [
+      "down; up",
+      "up; down",
+      "up; up",
+      "down; down",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-002",
+    "chapter": 21,
+    "set": 1,
+    "question": "The conductivity in doped semiconductors is affected by __ and __.",
+    "options": [
+      "pressure; temperature",
+      "impurities; temperature",
+      "impurities; pressure",
+      "volume; temperature",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-003",
+    "chapter": 21,
+    "set": 1,
+    "question": "The temperature affects the __ of intrinsic semiconductors.",
+    "options": [
+      "bandgap",
+      "atomic nature",
+      "conductivity",
+      "Miller indices",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-004",
+    "chapter": 21,
+    "set": 1,
+    "question": "Doped semiconductors can be __ or __.",
+    "options": [
+      "s-type; p-type",
+      "p-type; n-type",
+      "p-type; o-type",
+      "a-type; b-type",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-005",
+    "chapter": 21,
+    "set": 1,
+    "question": "Doped semiconductors are used to make __.",
+    "options": [
+      "superconductors",
+      "metallic devices",
+      "electronic devices",
+      "ceramic devices",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-006",
+    "chapter": 21,
+    "set": 1,
+    "question": "Elemental semiconductors are typically group __ materials.",
+    "options": [
+      "IA",
+      "IIA",
+      "IIIA",
+      "IVA",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-007",
+    "chapter": 21,
+    "set": 1,
+    "question": "Examples of elemental semiconductors are __ and __.",
+    "options": [
+      "Fe; Ni",
+      "Cu; Al",
+      "Si; GaAs",
+      "Sn; Pb",
+      "Si; Ge"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-008",
+    "chapter": 21,
+    "set": 1,
+    "question": "Compound semiconductors include __ compounds and __ compounds.",
+    "options": [
+      "III-V; II-VI",
+      "I-II; II-III",
+      "I-III; I-IV",
+      "III-V; IV-IV",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-009",
+    "chapter": 21,
+    "set": 1,
+    "question": "Examples of III-V compound semiconductors include __ and __.",
+    "options": [
+      "SiGe; GaAs",
+      "GaAs; InSb",
+      "ZnSe; InSb",
+      "GaAs; ZnTe",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-010",
+    "chapter": 21,
+    "set": 1,
+    "question": "Examples of II-VI compound semiconductors include __ and __.",
+    "options": [
+      "SiGe; GaAs",
+      "ZnSe; InSb",
+      "CdS; ZnTe",
+      "GaAs; ZnTe",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-011",
+    "chapter": 21,
+    "set": 1,
+    "question": "In compound semiconductors, the wider the __ difference between the constituting elements, the __ the energy bandgap.",
+    "options": [
+      "electronegativity; narrower",
+      "electronegativity; wider",
+      "atomic radius; narrower",
+      "atomic radius; wider",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-012",
+    "chapter": 21,
+    "set": 1,
+    "question": "In an intrinsic semiconductor, the valence band is typically __ and the conduction band is typically __.",
+    "options": [
+      "partially filled; partially filled",
+      "completely filled; partially filled",
+      "partially filled; completely filled",
+      "completely filled; completely empty",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-013",
+    "chapter": 21,
+    "set": 1,
+    "question": "In an intrinsic conductor, __ causes an electron to jump from the __ band to the __ band.",
+    "options": [
+      "momentum; conduction; valence",
+      "thermal excitation; valence; conduction",
+      "thermal excitation; conduction; valence",
+      "magnetism; electric; magnetic",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-014",
+    "chapter": 21,
+    "set": 1,
+    "question": "In an intrinsic conductor, thermal excitation creates a free electron in the __ band and a corresponding __ in the __ band.",
+    "options": [
+      "conduction; electron; valence",
+      "valence; electron; conduction",
+      "conduction; hole; valence",
+      "valence; hole; conduction",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-015",
+    "chapter": 21,
+    "set": 1,
+    "question": "Conductivity is caused primarily by __ excitation in intrinsic semiconductors.",
+    "options": [
+      "momentum",
+      "thermal",
+      "magnetic",
+      "electrical",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-016",
+    "chapter": 21,
+    "set": 1,
+    "question": "In a semiconductor, electrical conduction occurs by migration of __ and __ under the influence of an electric field.",
+    "options": [
+      "electrons; protons",
+      "protons; positrons",
+      "electrons; holes",
+      "protons; holes",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-017",
+    "chapter": 21,
+    "set": 1,
+    "question": "Electrical conductivity (in a semiconductor) can calculated by the expression sigma = __ + __, where n is the number of electrons/m^3, p is the number of holes/m^3, e is the electron charge, mue is the electron mobility and muh is the hole mobility.",
+    "options": [
+      "n/e*mue; p/e*muh",
+      "n*e*mue; p*e*muh",
+      "n*e/mue; p*e/muh",
+      "n+e*mue; p+e*muh",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-018",
+    "chapter": 21,
+    "set": 1,
+    "question": "The conductivity of pure silicon __ with increasing temperature.",
+    "options": [
+      "decreases",
+      "stays the same",
+      "increases",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-019",
+    "chapter": 21,
+    "set": 1,
+    "question": "The conductivity of intrinsic semiconductors __ with increasing temperature.",
+    "options": [
+      "decreases",
+      "stays the same",
+      "increases",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-020",
+    "chapter": 21,
+    "set": 1,
+    "question": "The conductivity of metals __ with increasing temperature.",
+    "options": [
+      "decreases",
+      "stays the same",
+      "increases",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-021",
+    "chapter": 21,
+    "set": 1,
+    "question": "The number of conduction electron in an intrinsic semiconductor is __ to __, where Egap is the energy bandgap, k is the Boltzmann constant, and T is the temperature of the semiconductor.",
+    "options": [
+      "proportional; Egap/kT",
+      "proportional; e^(-Egap/kT)",
+      "inversely proportional; Egap/kT",
+      "inversely proportional; e^(-Egap/kT)",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-022",
+    "chapter": 21,
+    "set": 1,
+    "question": "The bandgap of Si is __ eV.",
+    "options": [
+      "0.111",
+      "111",
+      "1.11",
+      "1E11",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-023",
+    "chapter": 21,
+    "set": 1,
+    "question": "The bandgap of Ge is __ eV.",
+    "options": [
+      "0.0067",
+      "0.67",
+      "6.7",
+      "67",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-024",
+    "chapter": 21,
+    "set": 1,
+    "question": "The bandgap of CdS is __ eV.",
+    "options": [
+      "0.24",
+      "24",
+      "240",
+      "2.40",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-025",
+    "chapter": 21,
+    "set": 1,
+    "question": "For an intrinsic semiconductor, the number of electrons is __ the number of holes.",
+    "options": [
+      "greater than",
+      "equal to",
+      "less than",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-026",
+    "chapter": 21,
+    "set": 1,
+    "question": "In an extrinsic semiconductor, __ create __ electrons or holes.",
+    "options": [
+      "thermal excitation; excess",
+      "thermal excitation; a scarcity",
+      "impurities; excess",
+      "impurities; a scarcity",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-027",
+    "chapter": 21,
+    "set": 1,
+    "question": "In an extrinsic semiconductor, the number of electrons is __ the number of holes.",
+    "options": [
+      "equal to",
+      "is not equal to",
+      "infinite compared to",
+      "zero compared to",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-028",
+    "chapter": 21,
+    "set": 1,
+    "question": "When we dope group V atoms into a group IV matrix, we obtain a __ semiconductor.",
+    "options": [
+      "n-type extrinsic",
+      "p-type extrinsic",
+      "n-type intrinsic",
+      "p-type intrinsic",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-029",
+    "chapter": 21,
+    "set": 1,
+    "question": "For an n-type semiconductor, the number of electrons is __ the number of holes.",
+    "options": [
+      "slightly greater than",
+      "slightly lower than",
+      "much lower than",
+      "much greater than",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s1-030",
+    "chapter": 21,
+    "set": 1,
+    "question": "If you dope group IV silicon with group V phosphorus, the phosphorus atoms donate excess __ to the semiconductor.",
+    "options": [
+      "holes",
+      "electrons",
+      "protons",
+      "neutrons",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-001",
+    "chapter": 21,
+    "set": 2,
+    "question": "When we dope group III atoms into a group IV matrix, we obtain a __ semiconductor.",
+    "options": [
+      "n-type extrinsic",
+      "p-type extrinsic",
+      "n-type intrinsic",
+      "p-type intrinsic",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-002",
+    "chapter": 21,
+    "set": 2,
+    "question": "For a p-type semiconductor, the number of electrons is __ the number of holes.",
+    "options": [
+      "slightly greater than",
+      "slightly lower than",
+      "much lower than",
+      "much greater than",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-003",
+    "chapter": 21,
+    "set": 2,
+    "question": "If you dope group IV silicon with group III boron, the boron atoms donate excess __ to the semiconductor.",
+    "options": [
+      "holes",
+      "electrons",
+      "protons",
+      "neutrons",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-004",
+    "chapter": 21,
+    "set": 2,
+    "question": "In an n-type semiconductor, the majority carriers are __.",
+    "options": [
+      "holes",
+      "electrons",
+      "protons",
+      "neutrons",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-005",
+    "chapter": 21,
+    "set": 2,
+    "question": "In an n-type semiconductor, the minority carriers are __.",
+    "options": [
+      "holes",
+      "electrons",
+      "protons",
+      "neutrons",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-006",
+    "chapter": 21,
+    "set": 2,
+    "question": "Group V impurities have __ valence electrons.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-007",
+    "chapter": 21,
+    "set": 2,
+    "question": "When a group-V impurity is added to Si (a group-IV matrix), __ valence electrons from the impurity form __ bonds with the nearest Si atom __ electrons.",
+    "options": [
+      "5; covalent; conduction",
+      "4; covalent; valence",
+      "5; ionic; valence",
+      "4; ionic; conduction",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-008",
+    "chapter": 21,
+    "set": 2,
+    "question": "When a group-V impurity is added to Si (a group-IV matrix), the __ valence electron from the impurity is donated to the __ band if kT > __ MeV.",
+    "options": [
+      "fourth; conduction; 44",
+      "fourth; valence; 440",
+      "fifth; conduction; 44",
+      "fifth; valence; 440",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-009",
+    "chapter": 21,
+    "set": 2,
+    "question": "Phosphorus substitutional atoms in a silicon are __ ionized at room temperature.",
+    "options": [
+      "not",
+      "triply",
+      "fully",
+      "doubly",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-010",
+    "chapter": 21,
+    "set": 2,
+    "question": "Donor exhaustion occurs in a n-type semiconductor when __ n-type dopant atoms in the material, have __ their extra electrons to the __ band.",
+    "options": [
+      "none of the; accepted; conduction",
+      "none of the; donated; valence",
+      "some of the; accepted; valence",
+      "all of the; donated; conduction",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-011",
+    "chapter": 21,
+    "set": 2,
+    "question": "Boron is a __ dopant in Si and Ge semiconductors.",
+    "options": [
+      "n-type",
+      "p-type",
+      "o-type",
+      "b-type",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-012",
+    "chapter": 21,
+    "set": 2,
+    "question": "Aluminum is a __ dopant in Si and Ge semiconductors.",
+    "options": [
+      "n-type",
+      "p-type",
+      "o-type",
+      "b-type",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-013",
+    "chapter": 21,
+    "set": 2,
+    "question": "Phosphorus is a __ dopant in Si and Ge semiconductors.",
+    "options": [
+      "n-type",
+      "p-type",
+      "o-type",
+      "b-type",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-014",
+    "chapter": 21,
+    "set": 2,
+    "question": "Arsenic is a __ dopant in Si and Ge semiconductors.",
+    "options": [
+      "n-type",
+      "p-type",
+      "o-type",
+      "b-type",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-015",
+    "chapter": 21,
+    "set": 2,
+    "question": "A group-IV p-type semiconductor is semiconductor with intentionally added group __ impurities.",
+    "options": [
+      "IV",
+      "III",
+      "II",
+      "V",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-016",
+    "chapter": 21,
+    "set": 2,
+    "question": "A p-type semiconductor is __ rich.",
+    "options": [
+      "positron",
+      "electron",
+      "hole",
+      "excess proton",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-017",
+    "chapter": 21,
+    "set": 2,
+    "question": "A group III impurity has __ valence electrons.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-018",
+    "chapter": 21,
+    "set": 2,
+    "question": "When a group-III impurity is added to Si (a group-IV matrix), __ valence electrons from the impurity form __ bonds with the nearest Si atom __ electrons.",
+    "options": [
+      "4; ionic; conduction",
+      "3; covalent; valence",
+      "3; ionic; valence",
+      "4; covalent; conduction",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-019",
+    "chapter": 21,
+    "set": 2,
+    "question": "When a group-III impurity is added to Si (a group-IV matrix), the __ valence electron from the matrix silicon is donated to the __ band of the impurity atom, if kT > __ MeV.",
+    "options": [
+      "third; valence; 450",
+      "third; conduction; 45",
+      "fourth; valence; 45",
+      "fourth; conduction; 450",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-020",
+    "chapter": 21,
+    "set": 2,
+    "question": "Boron substitutional atoms in a silicon are __ ionized at room temperature.",
+    "options": [
+      "not",
+      "triply",
+      "fully",
+      "doubly",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-021",
+    "chapter": 21,
+    "set": 2,
+    "question": "Acceptor saturation occurs in a p-type semiconductor when __ p-type dopant atoms have __ an electron from the __ band to create holes.",
+    "options": [
+      "none of the; accepted; conduction",
+      "none of the; donated; valence",
+      "all of the; accepted; valence",
+      "all of the; donated; conduction"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-022",
+    "chapter": 21,
+    "set": 2,
+    "question": "In a p-type semiconductor, the majority carriers are __.",
+    "options": [
+      "positron",
+      "electrons",
+      "holes",
+      "excess protons",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-023",
+    "chapter": 21,
+    "set": 2,
+    "question": "In a p-type semiconductor, the minority carriers are __.",
+    "options": [
+      "positron",
+      "electrons",
+      "holes",
+      "excess protons",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-024",
+    "chapter": 21,
+    "set": 2,
+    "question": "For doped silicon, the conductivity __ with increasing doping concentration.",
+    "options": [
+      "decreases",
+      "stays the same",
+      "increases",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-025",
+    "chapter": 21,
+    "set": 2,
+    "question": "For n-typed doped silicon, the activation energy is low enough for n- type atoms to donate __ to give the silicon __ band __.",
+    "options": [
+      "electrons; conduction; holes",
+      "holes; valence; electrons",
+      "electrons; conduction; electrons",
+      "holes; valence; holes",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-026",
+    "chapter": 21,
+    "set": 2,
+    "question": "For p-type doped silicon, the activation energy is low enough for p-type atoms to accept __ to give the silicon __ band __.",
+    "options": [
+      "electrons; conduction; holes",
+      "holes; valence; electrons",
+      "electrons; valence; holes",
+      "holes; conduction; electrons",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-027",
+    "chapter": 21,
+    "set": 2,
+    "question": "An extrinsic light doping level is __ /m^3 for phosphorus.",
+    "options": [
+      "1E210",
+      "1E2100",
+      "1E21000",
+      "1E21",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-028",
+    "chapter": 21,
+    "set": 2,
+    "question": "At T < __K, the thermal energy is too __ to excite donor electrons. This is called __.",
+    "options": [
+      "600; high; melt-up",
+      "150; high; melt-up",
+      "150; low; freeze-out",
+      "600; low; freeze-out",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-029",
+    "chapter": 21,
+    "set": 2,
+    "question": "In an extrinsic semiconductor, conduction is extrinsic for temperatures between __ and __.",
+    "options": [
+      "0 K; 150 K",
+      "150 K; 400 K",
+      "400 K; 600 K",
+      "600 K; 1000 K",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch21-s2-030",
+    "chapter": 21,
+    "set": 2,
+    "question": "In an extrinsic semiconductor, conduction is __ for temperatures much greater than __.",
+    "options": [
+      "extrinsic; 400 K",
+      "extrinsic; 4000 K",
+      "intrinsic; 400 K",
+      "intrinsic; 4000 K",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
