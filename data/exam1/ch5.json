@@ -58,7 +58,13 @@
     "chapter": 5,
     "set": 1,
     "question": "The letters __ are used to specify the indices of directions in a unit cell.",
-    "options": ["a,b,c", "x,y,z", "u,v,w", "1,2,3", "A,B,C"],
+    "options": [
+      "a,b,c",
+      "x,y,z",
+      "u,v,w",
+      "1,2,3",
+      "A,B,C"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -160,7 +166,13 @@
     "chapter": 5,
     "set": 1,
     "question": "The atom position 0,0,0 is at the __ of the unit cell.",
-    "options": ["end", "origin", "middle", "top corner", "side face"],
+    "options": [
+      "end",
+      "origin",
+      "middle",
+      "top corner",
+      "side face"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
