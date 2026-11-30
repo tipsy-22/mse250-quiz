@@ -634,7 +634,13 @@
     "chapter": 3,
     "set": 2,
     "question": "The equilibrium bond length for NaCl (table salt) is __ nm.",
-    "options": ["2800", "280", "28", "0.28", "0.00028"],
+    "options": [
+      "2800",
+      "280",
+      "28",
+      "0.28",
+      "0.00028"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -664,7 +670,13 @@
     "chapter": 3,
     "set": 2,
     "question": "In the Atomic-bonding Force curve, the equilibrium separation between atoms occurs when the net force is __.",
-    "options": ["positive", "negative", "infinite", "covalent", "zero"],
+    "options": [
+      "positive",
+      "negative",
+      "infinite",
+      "covalent",
+      "zero"
+    ],
     "correctIndex": 4,
     "box": 0,
     "correctStreak": 0,
@@ -712,7 +724,13 @@
     "chapter": 3,
     "set": 2,
     "question": "On the energy versus interatomic-distance plot, a deeper potential-energy-well depth (for a given material) results in __ bonding.",
-    "options": ["stronger", "weaker", "infinite", "no", "none of the above"],
+    "options": [
+      "stronger",
+      "weaker",
+      "infinite",
+      "no",
+      "none of the above"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -724,7 +742,13 @@
     "chapter": 3,
     "set": 2,
     "question": "Of the four major kinds of atomic bonding, __ bonding has the shallowest potential-energy well.",
-    "options": ["covalent", "Van Der Waals", "ionic", "metallic", "hydrogen"],
+    "options": [
+      "covalent",
+      "Van Der Waals",
+      "ionic",
+      "metallic",
+      "hydrogen"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -736,7 +760,13 @@
     "chapter": 3,
     "set": 2,
     "question": "Of the four major kinds of atomic bonding, __ has the weakest bond-strength.",
-    "options": ["Van Der Waals", "covalent", "ionic", "metallic", "hydrogen"],
+    "options": [
+      "Van Der Waals",
+      "covalent",
+      "ionic",
+      "metallic",
+      "hydrogen"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -748,7 +778,13 @@
     "chapter": 3,
     "set": 2,
     "question": "Of the four major kinds of atomic bonding, __ bonding has the deepest potential-energy well.",
-    "options": ["Van der Waals", "covalent", "ionic", "metallic", "hydrogen"],
+    "options": [
+      "Van der Waals",
+      "covalent",
+      "ionic",
+      "metallic",
+      "hydrogen"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -760,7 +796,13 @@
     "chapter": 3,
     "set": 2,
     "question": "Of the four major kinds of atomic bonding, __ bonding has highest bond-strength.",
-    "options": ["Van Der Waals", "covalent", "ionic", "metallic", "hydrogen"],
+    "options": [
+      "Van Der Waals",
+      "covalent",
+      "ionic",
+      "metallic",
+      "hydrogen"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -772,7 +814,13 @@
     "chapter": 3,
     "set": 2,
     "question": "Of the four major types of atomic bonding, __ bonding has the second (deeper) potential-well depth, as we move from the shallowest well to the deepest well.",
-    "options": ["Van Der Waals", "covalent", "ionic", "metallic", "hydrogen"],
+    "options": [
+      "Van Der Waals",
+      "covalent",
+      "ionic",
+      "metallic",
+      "hydrogen"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -784,7 +832,13 @@
     "chapter": 3,
     "set": 2,
     "question": "Of the four major types of atomic bonding, __ bonding has the third (deeper) potential-well depth, as we move from the shallowest well to the deepest well.",
-    "options": ["Van Der Waals", "covalent", "ionic", "metallic", "hydrogen"],
+    "options": [
+      "Van Der Waals",
+      "covalent",
+      "ionic",
+      "metallic",
+      "hydrogen"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
