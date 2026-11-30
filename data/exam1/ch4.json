@@ -22,7 +22,13 @@
     "chapter": 4,
     "set": 1,
     "question": "The way the atoms and molecules of a material arrange themselves can affect the material's __.",
-    "options": ["atoms", "molecules", "quarks", "properties", "serendipity"],
+    "options": [
+      "atoms",
+      "molecules",
+      "quarks",
+      "properties",
+      "serendipity"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -34,7 +40,13 @@
     "chapter": 4,
     "set": 1,
     "question": "A collection of points can be arranged in three dimensional space to form crystal __.",
-    "options": ["structures", "properties", "lattices", "magnets", "zones"],
+    "options": [
+      "structures",
+      "properties",
+      "lattices",
+      "magnets",
+      "zones"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -64,7 +76,13 @@
     "chapter": 4,
     "set": 1,
     "question": "Crystal lattices have characteristic lengths called __ lengths.",
-    "options": ["unit-cell", "atomic", "molecular", "particular", "general"],
+    "options": [
+      "unit-cell",
+      "atomic",
+      "molecular",
+      "particular",
+      "general"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -76,7 +94,13 @@
     "chapter": 4,
     "set": 1,
     "question": "Crystal lattices have characteristic angles called __ angles.",
-    "options": ["atomic", "molecular", "particular", "particular", "unit-cell"],
+    "options": [
+      "atomic",
+      "molecular",
+      "particular",
+      "particular",
+      "unit-cell"
+    ],
     "correctIndex": 4,
     "box": 0,
     "correctStreak": 0,
@@ -124,7 +148,13 @@
     "chapter": 4,
     "set": 1,
     "question": "How many possible crystal systems are there?",
-    "options": ["2", "4", "7", "8", "16"],
+    "options": [
+      "2",
+      "4",
+      "7",
+      "8",
+      "16"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -136,7 +166,13 @@
     "chapter": 4,
     "set": 1,
     "question": "How many possible Bravais lattices are there?",
-    "options": ["7", "14", "21", "28", "25"],
+    "options": [
+      "7",
+      "14",
+      "21",
+      "28",
+      "25"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -220,7 +256,13 @@
     "chapter": 4,
     "set": 1,
     "question": "The lattice parameter is commonly designated by __.",
-    "options": ["ao", "ABC", "UVW", "XYZ", "alpha"],
+    "options": [
+      "ao",
+      "ABC",
+      "UVW",
+      "XYZ",
+      "alpha"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -286,7 +328,13 @@
     "chapter": 4,
     "set": 1,
     "question": "The smallest building block of a crystal lattice is called a __.",
-    "options": ["atom", "unit cell", "molecule", "lattice point", "structure"],
+    "options": [
+      "atom",
+      "unit cell",
+      "molecule",
+      "lattice point",
+      "structure"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -298,7 +346,13 @@
     "chapter": 4,
     "set": 1,
     "question": "A unit cell is defined by its __.",
-    "options": ["lengths", "widths", "lattice parameters", "angles", "heights"],
+    "options": [
+      "lengths",
+      "widths",
+      "lattice parameters",
+      "angles",
+      "heights"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -454,7 +508,13 @@
     "chapter": 4,
     "set": 1,
     "question": "There are __ lattice constants that can be used to define any unit cell.",
-    "options": ["2", "6", "3", "4", "12"],
+    "options": [
+      "2",
+      "6",
+      "3",
+      "4",
+      "12"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -484,7 +544,13 @@
     "chapter": 4,
     "set": 2,
     "question": "There are __ space-filling crystal systems.",
-    "options": ["7", "14", "21", "28", "35"],
+    "options": [
+      "7",
+      "14",
+      "21",
+      "28",
+      "35"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -496,7 +562,13 @@
     "chapter": 4,
     "set": 2,
     "question": "There are __ Bravais lattices.",
-    "options": ["7", "14", "21", "28", "35"],
+    "options": [
+      "7",
+      "14",
+      "21",
+      "28",
+      "35"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -526,7 +598,13 @@
     "chapter": 4,
     "set": 2,
     "question": "There are __ Cubic Bravais lattices.",
-    "options": ["2", "3", "4", "7", "14"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "14"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -574,7 +652,13 @@
     "chapter": 4,
     "set": 2,
     "question": "There are __ orthorhombic Bravais lattices.",
-    "options": ["4", "3", "2", "7", "14"],
+    "options": [
+      "4",
+      "3",
+      "2",
+      "7",
+      "14"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -586,7 +670,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many hexagonal Bravais lattices are there?",
-    "options": ["2", "3", "4", "1", "7"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "7"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -795,7 +885,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many cubic Bravais lattices are there?",
-    "options": ["2", "3", "4", "5", "7"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -807,7 +903,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many Tetragonal Bravais lattices are there?",
-    "options": ["2", "3", "4", "5", "7"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -819,7 +921,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many Orthorhombic Bravais lattices are there?",
-    "options": ["2", "3", "4", "5", "7"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -831,7 +939,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many hexagonal Bravais lattices are there?",
-    "options": ["2", "3", "4", "1", "7"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "7"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -843,7 +957,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many monoclinic Bravais lattices are there?",
-    "options": ["2", "3", "4", "5", "7"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -855,7 +975,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many triclinic Bravais lattices are there?",
-    "options": ["2", "3", "4", "1", "7"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "7"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -867,7 +993,13 @@
     "chapter": 4,
     "set": 2,
     "question": "How many trigonal Bravais lattices are there?",
-    "options": ["2", "3", "4", "7", "1"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "1"
+    ],
     "correctIndex": 4,
     "box": 0,
     "correctStreak": 0,
@@ -879,7 +1011,13 @@
     "chapter": 4,
     "set": 2,
     "question": "The simplest Bravais lattice is the Primitive lattice and it is designated by the letter __.",
-    "options": ["BL", "P", "PL", "SC", "BCC"],
+    "options": [
+      "BL",
+      "P",
+      "PL",
+      "SC",
+      "BCC"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -891,7 +1029,13 @@
     "chapter": 4,
     "set": 2,
     "question": "A body-centered Bravais lattice is commonly designated by the letter __.",
-    "options": ["B", "I (upper case i)", "C", "P", "F"],
+    "options": [
+      "B",
+      "I (upper case i)",
+      "C",
+      "P",
+      "F"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -903,7 +1047,13 @@
     "chapter": 4,
     "set": 2,
     "question": "A four-face-centered Bravais lattice is commonly designated by the letter __.",
-    "options": ["B", "I", "C", "F", "P"],
+    "options": [
+      "B",
+      "I",
+      "C",
+      "F",
+      "P"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -915,7 +1065,13 @@
     "chapter": 4,
     "set": 2,
     "question": "A two-face-centered Bravais lattice is commonly designated by the letter __.",
-    "options": ["F", "C", "I", "P", "B"],
+    "options": [
+      "F",
+      "C",
+      "I",
+      "P",
+      "B"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
