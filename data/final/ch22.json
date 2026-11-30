@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "ch22-s1-001",
+    "chapter": 22,
+    "set": 1,
+    "question": "The structure of glassy silicate ceramics can be modified by __ modifiers.",
+    "options": [
+      "network",
+      "silicate",
+      "ceramic",
+      "glassy",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-002",
+    "chapter": 22,
+    "set": 1,
+    "question": "The properties of glassy silicate ceramics can be modified by modifying the __ of the materials.",
+    "options": [
+      "nuclear levels",
+      "structure",
+      "atomic levels",
+      "properties",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-003",
+    "chapter": 22,
+    "set": 1,
+    "question": "Flaws can significantly affect the __ of ceramics.",
+    "options": [
+      "nuclear levels",
+      "atomic levels",
+      "strength",
+      "conductivity",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-004",
+    "chapter": 22,
+    "set": 1,
+    "question": "There are different methods for making ceramics __.",
+    "options": [
+      "ductile",
+      "strong",
+      "tensile",
+      "stretchy",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-005",
+    "chapter": 22,
+    "set": 1,
+    "question": "Ceramic materials can be classified as __, __, __, __, __ and __.",
+    "options": [
+      "glasses; metals; refractories; abrasives; cements; advanced ceramics",
+      "glasses; clays; metals; abrasives; cements; advanced polymers",
+      "glasses; clays; refractories; abrasives; cements; advanced ceramics",
+      "glasses; clays; refractories; metals; cements; advanced polymers",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-006",
+    "chapter": 22,
+    "set": 1,
+    "question": "Ceramic glasses can be used for __ applications.",
+    "options": [
+      "only optical",
+      "optical and glass container",
+      "only glass container",
+      "stretchy",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-007",
+    "chapter": 22,
+    "set": 1,
+    "question": "Ceramic clays can be used for __.",
+    "options": [
+      "optical applications",
+      "glass containers",
+      "whiteware containers",
+      "polymer bags",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-008",
+    "chapter": 22,
+    "set": 1,
+    "question": "Ceramic refractories can be used for __ for __ applications.",
+    "options": [
+      "magnets; magnetic",
+      "wires; electrically conducting",
+      "bricks; low temperature cycling",
+      "bricks; high temperature",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-009",
+    "chapter": 22,
+    "set": 1,
+    "question": "Ceramic abrasives are used for __, __ and __ applications.",
+    "options": [
+      "glasses; glass containers; glassware",
+      "metal; cutting; polishing",
+      "sandpaper; cutting; polishing",
+      "sandpaper; polymer; polishing",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-010",
+    "chapter": 22,
+    "set": 1,
+    "question": "Ceramic cements are used for __ applications.",
+    "options": [
+      "electrical",
+      "magnetic",
+      "semiconducting",
+      "structural",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-011",
+    "chapter": 22,
+    "set": 1,
+    "question": "Advanced ceramics are used for __ and __.",
+    "options": [
+      "glasses; glass containers",
+      "engine parts; sensors",
+      "whiteware; dinnerware",
+      "sandpaper; abrasives",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-012",
+    "chapter": 22,
+    "set": 1,
+    "question": "Ceramic silicate glasses are __ silicates (SiO2) containing other __ such as __, __, __ and __.",
+    "options": [
+      "crystalline; nitrides; CaN; NaN; K2N; Al2N3",
+      "crystalline; oxides; CaO; NaO2; K2O; Al2O3",
+      "non-crystalline; nitrides; CaN; NaN; K2N; Al2N3",
+      "non-crystalline; oxides; CaO; NaO2; K2O; Al2O3",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-013",
+    "chapter": 22,
+    "set": 1,
+    "question": "Container/window glasses contain about __ wt% __ and __ oxides, whose __ are incorporated within the __ network.",
+    "options": [
+      "30; Ca; Na; cations; SiO4",
+      "3; Ca; Na; anions; CH4",
+      "300; Pb; Sn; cations; SiO4",
+      "3000; Fe; Ni; anions; CH4",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-014",
+    "chapter": 22,
+    "set": 1,
+    "question": "In soda-lime-silica flat glass, __ and __ are added into the glass to act as __ modifiers.",
+    "options": [
+      "Pb; Sn; network",
+      "Fe; Ni; linear",
+      "Ca; Na; network",
+      "Ca; Na; linear",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-015",
+    "chapter": 22,
+    "set": 1,
+    "question": "In a sodium silicate glass, __ is the glass forming ion, __ is the modifying ion, and the oxygen can be __ and __ atoms.",
+    "options": [
+      "sodium; silicon; cation; anion",
+      "silicon; sodium; bridging; nonbridging",
+      "iron; sodium; bridging; nonbridging",
+      "lead; sodium; cation; anion",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-016",
+    "chapter": 22,
+    "set": 1,
+    "question": "The major types of glasses are __, __, __ and __ glasses.",
+    "options": [
+      "lead; iron; silicon; boron",
+      "soda ash; iron; borosilicate; high silica",
+      "soda lime; lead; iron silicate; high silica",
+      "soda ash; lead; borosilicate; high iron",
+      "soda lime; lead; borosilicate; high silica"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-017",
+    "chapter": 22,
+    "set": 1,
+    "question": "Soda lime glass contains about 11% __ and about 13% __.",
+    "options": [
+      "PbO; PbN",
+      "CaO; Na2O",
+      "CaN; CaO",
+      "NaN; Na2O",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-018",
+    "chapter": 22,
+    "set": 1,
+    "question": "Soda-lime glass is __ and __ to melt and shape",
+    "options": [
+      "inexpensive; easy",
+      "inexpensive; difficult",
+      "expensive; difficult",
+      "expensive; easy",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-019",
+    "chapter": 22,
+    "set": 1,
+    "question": "The most widely used glass is __ glass.",
+    "options": [
+      "lead",
+      "soda-lime",
+      "borosilicate",
+      "high silica",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-020",
+    "chapter": 22,
+    "set": 1,
+    "question": "Soda-lime glass is used for __, __, __ and __.",
+    "options": [
+      "fine crystal; radiation windows; TV tube parts",
+      "labware; kitchenware; glass pipe; sealed-beam headlights",
+      "windows; bottles; light bulbs; jars",
+      "spacecraft windows; labware; fiber optics",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-021",
+    "chapter": 22,
+    "set": 1,
+    "question": "Soda-lime glass has __ durability, __ chemically resistant, and has __ thermal-shock resistance.",
+    "options": [
+      "high; is not; poor",
+      "high; is; high",
+      "poor; is not; poor",
+      "poor; is not; high",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-022",
+    "chapter": 22,
+    "set": 1,
+    "question": "Lead glass contains 20-30% lead __.",
+    "options": [
+      "nitride",
+      "carbonate",
+      "oxide",
+      "ferrite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-023",
+    "chapter": 22,
+    "set": 1,
+    "question": "Lead glass has __ density, is __, and is very __ to melt and shape, cut and engrave.",
+    "options": [
+      "low; dull; difficult",
+      "low; brilliant; easy",
+      "high; dull; difficult",
+      "high; brilliant; easy",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-024",
+    "chapter": 22,
+    "set": 1,
+    "question": "Lead glass has __ durability and is __ to scratch.",
+    "options": [
+      "high; easy",
+      "poor; easy",
+      "poor; difficult",
+      "high; difficult",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-025",
+    "chapter": 22,
+    "set": 1,
+    "question": "Lead glass is used for __, __ and __.",
+    "options": [
+      "fine crystal; radiation windows; TV tube parts",
+      "labware; kitchenware; glass pipe; sealed-beam headlights",
+      "windows; bottles; light bulbs; jars",
+      "spacecraft windows; labware; fiber optics",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-026",
+    "chapter": 22,
+    "set": 1,
+    "question": "Borosilicate glass usually contains 5-13% of boron __.",
+    "options": [
+      "nitride",
+      "oxide",
+      "hydride",
+      "carbonate",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-027",
+    "chapter": 22,
+    "set": 1,
+    "question": "Borosilicate glass has very __ thermal shock resistance, very __ chemical durability; it is __ to melt and shape.",
+    "options": [
+      "good; good; easy",
+      "poor; good; easy",
+      "good; poor; difficult",
+      "poor; poor; difficult",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-028",
+    "chapter": 22,
+    "set": 1,
+    "question": "Borosilicate glass is not suitable for __ applications.",
+    "options": [
+      "thermal shock",
+      "long-term high temperature",
+      "chemical durability",
+      "melt and shaping",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-029",
+    "chapter": 22,
+    "set": 1,
+    "question": "Borosilicate glass is used for __, __, __ and __.",
+    "options": [
+      "fine crystal; radiation windows; TV tube parts",
+      "labware; kitchenware; glass pipe; sealed-beam headlights",
+      "windows; bottles; light bulbs; jars",
+      "spacecraft windows; labware; fiber optics",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s1-030",
+    "chapter": 22,
+    "set": 1,
+    "question": "High silica glass is typically 96-100% silicon __.",
+    "options": [
+      "nitride",
+      "oxide",
+      "hydride",
+      "carbonate",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-001",
+    "chapter": 22,
+    "set": 2,
+    "question": "Fused quartz glass is __ % silica.",
+    "options": [
+      "0",
+      "100",
+      "50",
+      "80",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-002",
+    "chapter": 22,
+    "set": 2,
+    "question": "High-silica glass has __ thermal resistance.",
+    "options": [
+      "low",
+      "medium",
+      "outstanding",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-003",
+    "chapter": 22,
+    "set": 2,
+    "question": "High-silica glass is __ to make, and very __.",
+    "options": [
+      "difficult; expensive",
+      "easy; inexpensive",
+      "easy; expensive",
+      "difficult; inexpensive",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-004",
+    "chapter": 22,
+    "set": 2,
+    "question": "High-silica glass is used for __, __ and __.",
+    "options": [
+      "fine crystal; radiation windows; TV tube parts",
+      "labware; kitchenware; glass pipe; sealed-beam headlights",
+      "windows; bottles; light bulbs; jars",
+      "spacecraft windows; labware; fiber optics",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-005",
+    "chapter": 22,
+    "set": 2,
+    "question": "Borosilicate glass is also called __ glass.",
+    "options": [
+      "Vycor",
+      "Pyrex",
+      "container",
+      "boron",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-006",
+    "chapter": 22,
+    "set": 2,
+    "question": "Soda-lime glass is also called __ glass.",
+    "options": [
+      "container",
+      "sodium",
+      "lime",
+      "Pyrex",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-007",
+    "chapter": 22,
+    "set": 2,
+    "question": "Fiberglass contains __, __, __ and __ oxides.",
+    "options": [
+      "Pb; Sn; Cd; Te",
+      "Fe; Ni; Cr; Cd",
+      "Ca; Al; B; Mg",
+      "C; H; O; N",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-008",
+    "chapter": 22,
+    "set": 2,
+    "question": "Fiberglass is __ to draw into fibers, and it is used in glass-__ composites.",
+    "options": [
+      "difficult; ceramic",
+      "difficult; polymer",
+      "easy; metal",
+      "easy; resin",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-009",
+    "chapter": 22,
+    "set": 2,
+    "question": "The viscosity of a glass typically __ as the temperature is increased.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "becomes infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-010",
+    "chapter": 22,
+    "set": 2,
+    "question": "The units of viscosity are __ or __.",
+    "options": [
+      "Kg; grams",
+      "Newtons; Kilo-Newtons",
+      "Pascals; MPa",
+      "Pascal-seconds; Poise",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-011",
+    "chapter": 22,
+    "set": 2,
+    "question": "At a given temperature, fused-silica glass has __ viscosity of the various industrial glasses.",
+    "options": [
+      "the highest",
+      "the lowest",
+      "the middle",
+      "an infinite value compared to the",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-012",
+    "chapter": 22,
+    "set": 2,
+    "question": "At a given temperature, fused-silica glass has __ fluidity of the various industrial glasses.",
+    "options": [
+      "the highest",
+      "the lowest",
+      "the middle",
+      "an infinite value compared to the",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-013",
+    "chapter": 22,
+    "set": 2,
+    "question": "At a given temperature, soda-lime glass has __ viscosity of the various industrial glasses.",
+    "options": [
+      "highest",
+      "lowest",
+      "middle",
+      "an infinite value compared to the",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-014",
+    "chapter": 22,
+    "set": 2,
+    "question": "At a given temperature, soda-lime glass has __ fluidity of the various industrial glasses.",
+    "options": [
+      "the highest",
+      "the lowest",
+      "the middle",
+      "an infinite value compared to the",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-015",
+    "chapter": 22,
+    "set": 2,
+    "question": "The important temperatures in glasses are defined in terms of __.",
+    "options": [
+      "Young’s Modulus",
+      "viscosity",
+      "brittleness",
+      "ductility",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-016",
+    "chapter": 22,
+    "set": 2,
+    "question": "The important temperatures in glasses are the __, __, __, __, and __ points.",
+    "options": [
+      "embrittlement; working; softening; vacuum; strain",
+      "melting; embrittlement; vacuum; annealing; strain",
+      "melting; working; softening; annealing; strain",
+      "vacuum; working; embrittlement; annealing; strain",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-017",
+    "chapter": 22,
+    "set": 2,
+    "question": "Above the __ temperature, glass is liquid",
+    "options": [
+      "annealing",
+      "working",
+      "melting",
+      "softening",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-018",
+    "chapter": 22,
+    "set": 2,
+    "question": "At the working temperature, glass is __.",
+    "options": [
+      "liquid",
+      "easily deformed",
+      "difficult to deform",
+      "brittle",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-019",
+    "chapter": 22,
+    "set": 2,
+    "question": "The softening point is the maximum temperature at which a glass piece __ shape __.",
+    "options": [
+      "loses; integrity",
+      "gains; toughness",
+      "gains; brittleness",
+      "maintains; for a long time",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-020",
+    "chapter": 22,
+    "set": 2,
+    "question": "At the annealing point, __ processes help relax __ in the glass.",
+    "options": [
+      "melting; solid phases",
+      "creep; external strains",
+      "diffusion; internal stresses",
+      "fatigue; internal stresses",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-021",
+    "chapter": 22,
+    "set": 2,
+    "question": "Below the strain point of a glass, __ occurs before __.",
+    "options": [
+      "plastic deformation; fracture",
+      "fracture; plastic deformation",
+      "melting; fracture",
+      "melting; plastic deformation",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-022",
+    "chapter": 22,
+    "set": 2,
+    "question": "At the melting point, the viscosity of a glass is __ Poise.",
+    "options": [
+      "100",
+      "1",
+      "10",
+      "1000",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-023",
+    "chapter": 22,
+    "set": 2,
+    "question": "At the working point, the viscosity of a glass is __ Poise.",
+    "options": [
+      "1",
+      "1E4",
+      "14",
+      "1E40",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-024",
+    "chapter": 22,
+    "set": 2,
+    "question": "At the softening point, the viscosity of a glass is __ Poise.",
+    "options": [
+      "47",
+      "470",
+      "4E7",
+      "4E70",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-025",
+    "chapter": 22,
+    "set": 2,
+    "question": "At the annealing point, the viscosity of a glass is __ Poise.",
+    "options": [
+      "13",
+      "130",
+      "1E130",
+      "1E13",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-026",
+    "chapter": 22,
+    "set": 2,
+    "question": "At the strain point, the viscosity of a glass is __ Poise.",
+    "options": [
+      "34",
+      "340",
+      "3E1400",
+      "3E140",
+      "3E14"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-027",
+    "chapter": 22,
+    "set": 2,
+    "question": "Glass forming operations are performed between the __ and __ points.",
+    "options": [
+      "softening; melting",
+      "annealing; softening",
+      "annealing; melting",
+      "softening; working",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-028",
+    "chapter": 22,
+    "set": 2,
+    "question": "Ceramic fabrication methods include __ forming, __ forming, and __.",
+    "options": [
+      "glass; particulate; extrusion",
+      "wire drawing; particulate; cementation",
+      "glass; sheet rolling; cementation",
+      "glass; particulate; calendaring",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-029",
+    "chapter": 22,
+    "set": 2,
+    "question": "Glass forming methods include __, __ and __.",
+    "options": [
+      "casting; blowing; fiber drawing",
+      "pressing; blowing; fiber drawing",
+      "casting; extrusion; annealing",
+      "casting; blowing; pressing",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch22-s2-030",
+    "chapter": 22,
+    "set": 2,
+    "question": "In glass forming by pressing, a molten __ of glass is placed in a Parison __, and a pressing __ is used to __ the gob into the shape of the final product.",
+    "options": [
+      "rectangle; mold; sheet; shape",
+      "cube; cast; sphere; extrude",
+      "gob; mold; rod; press",
+      "sphere; die; cube; intrude",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
