@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "ch24-s1-001",
+    "chapter": 24,
+    "set": 1,
+    "question": "Composites are used in __, __, __ __, and __.",
+    "options": [
+      "airplanes; window glass panes; motorcycles; ice-skates; computer hard- drives",
+      "airplanes; bicycles; motorcycles; ice-skates; computer hard-drives",
+      "airplanes; bicycles; metal spoons; ice-skates; computer hard-drives",
+      "airplanes; bicycles; motorcycles; plastic grocery bags; computer hard- drives",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-002",
+    "chapter": 24,
+    "set": 1,
+    "question": "In the year 2000, the top two areas for composite products (in Billions of pounds of shipments) were __ and __.",
+    "options": [
+      "transportation; construction",
+      "computers; software",
+      "clothing; home fabrics",
+      "glass window panes; computers",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-003",
+    "chapter": 24,
+    "set": 1,
+    "question": "Composite materials can be classified as __ reinforced and __ reinforced materials.",
+    "options": [
+      "sheet; roll",
+      "fiber; particle",
+      "positive; negative",
+      "ferrite; austenite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-004",
+    "chapter": 24,
+    "set": 1,
+    "question": "Fiber-reinforced composite materials can be classified as __ fiber reinforced and __ fiber reinforced materials.",
+    "options": [
+      "temporary; permanent",
+      "positive; negative",
+      "continuous; discontinuous",
+      "iron; steel",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-005",
+    "chapter": 24,
+    "set": 1,
+    "question": "Discontinuous-fiber-reinforced composite materials can have fibers that have __ or __ orientations.",
+    "options": [
+      "up; down",
+      "left; right",
+      "parallel; perpendicular",
+      "random; preferred",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-006",
+    "chapter": 24,
+    "set": 1,
+    "question": "Continuous-fiber-reinforced composite materials can have __ or __ structures.",
+    "options": [
+      "up; down",
+      "left; right",
+      "parallel; perpendicular",
+      "single layer; multi-layer",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-007",
+    "chapter": 24,
+    "set": 1,
+    "question": "Single-layer continuous-fiber composites can have __ or __ reinforcement.",
+    "options": [
+      "up; down",
+      "left; right",
+      "unidirectional; bidirectional",
+      "positive; negative",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-008",
+    "chapter": 24,
+    "set": 1,
+    "question": "Multi-layer continuous-fiber composites can be __ or __.",
+    "options": [
+      "up; down",
+      "laminates; hybrids",
+      "positive; negative",
+      "left; right",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-009",
+    "chapter": 24,
+    "set": 1,
+    "question": "Particle-reinforced composites can have __ or __ orientations.",
+    "options": [
+      "random; preferred",
+      "up; down",
+      "positive; negative",
+      "left; right",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-010",
+    "chapter": 24,
+    "set": 1,
+    "question": "Fiber alignment in a composite can be __, __ or __.",
+    "options": [
+      "aligned continuous; aligned discontinuous; random discontinuous",
+      "random continuous; aligned discontinuous; random discontinuous",
+      "positive; negative; zero",
+      "random continuous; aligned continuous; random discontinuous",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-011",
+    "chapter": 24,
+    "set": 1,
+    "question": "Composites are __ materials that contain a __ and a __.",
+    "options": [
+      "single-phase; solute; solvent",
+      "multi-phase; matrix; reinforcing phase",
+      "multi-phase; solute; solvent",
+      "single-phase; matrix; reinforcing phase",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-012",
+    "chapter": 24,
+    "set": 1,
+    "question": "In a composite, the matrix is the __ phase, and the reinforcing phase __ the matrix __.",
+    "options": [
+      "discontinuous; reinforces; weakness",
+      "discontinuous; softens; strength",
+      "continuous; enhances; properties",
+      "continuous; improves; nuclear properties",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-013",
+    "chapter": 24,
+    "set": 1,
+    "question": "Composites can be classified as __ matrix composites, __ matrix composites and __ matrix composites.",
+    "options": [
+      "nuclear; electronic; magnetic",
+      "metal; metallic; metalloid",
+      "positive; negative; neutral",
+      "metal; ceramic; polymer",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-014",
+    "chapter": 24,
+    "set": 1,
+    "question": "MMC composites are __ composites.",
+    "options": [
+      "metal-matrix",
+      "multi-molecular",
+      "multi-metal",
+      "multi-matrix",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-015",
+    "chapter": 24,
+    "set": 1,
+    "question": "CMC composites are __ composites.",
+    "options": [
+      "composite-matrix",
+      "ceramic-matrix",
+      "cement-matrix",
+      "ceramic-metal",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-016",
+    "chapter": 24,
+    "set": 1,
+    "question": "PMC composites are __ composites.",
+    "options": [
+      "polymer-metal",
+      "poly-molecule",
+      "polymer-matrix",
+      "positive-matrix",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-017",
+    "chapter": 24,
+    "set": 1,
+    "question": "Addition of a reinforcing phase to a metal (to create a metal-matrix composite) __ the yield-strength, __ the tensile-strength, and __ the creep- resistance of the material.",
+    "options": [
+      "decreases; increases; increases",
+      "increases; decreases; increases",
+      "increases; increases; decreases",
+      "increases; increases; increases",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-018",
+    "chapter": 24,
+    "set": 1,
+    "question": "Addition of a reinforcing phase to a ceramic (to create a ceramic-matrix composite) __ toughness of the material.",
+    "options": [
+      "increases the",
+      "decreases the",
+      "maintains the same",
+      "makes infinite the",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-019",
+    "chapter": 24,
+    "set": 1,
+    "question": "Addition of a reinforcing phase to a polymer (to create a polymer- matrix composite) increases the __, __, __, and __ of the material.",
+    "options": [
+      "Miller indices, ductility; tensile strength; creep resistance",
+      "Bragg modulus, yield-strength; malleability; ductility",
+      "Young’s modulus, ductility; tensile strength; creep resistance",
+      "Young’s modulus, yield-strength; tensile strength; creep resistance",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-020",
+    "chapter": 24,
+    "set": 1,
+    "question": "Reinforcing phases (for use in a composite material) can be classified as __, __ or __ phases.",
+    "options": [
+      "positive; negative; neutral",
+      "electronic; nuclear; crystallographic",
+      "particle; fiber; structural",
+      "electron; proton; neutron",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-021",
+    "chapter": 24,
+    "set": 1,
+    "question": "An example of a metal-matrix aligned-continuous-fiber composite is __ by __.",
+    "options": [
+      "gamma-prime (Ni3Al)-alpha(Mo); eutectoid reaction",
+      "gamma-prime (Ni3Al)-alpha(Mo); eutectic solidification",
+      "gamma-prime (Ni3Al)-alpha(Mo); peritectic reaction",
+      "iron-ceramic; sintering",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-022",
+    "chapter": 24,
+    "set": 1,
+    "question": "In the gamma-prime (Ni3Al)-alpha(Mo) metal-matrix composite, __ is the matrix material, and it is __.",
+    "options": [
+      "alpha molybdenum; ductile",
+      "Ni3Al; ductile",
+      "alpha molybdenum; brittle",
+      "Ni3Al; brittle",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-023",
+    "chapter": 24,
+    "set": 1,
+    "question": "In the gamma-prime (Ni3Al)-alpha(Mo) metal-matrix composite, __ is the fiber material, and it is __.",
+    "options": [
+      "gamma-prime (Ni3Al); ductile",
+      "gamma-prime (Ni3Al); brittle",
+      "alpha molybdenum; brittle",
+      "alpha molybdenum; ductile",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-024",
+    "chapter": 24,
+    "set": 1,
+    "question": "An example of a ceramic-matrix aligned-continuous-fiber composite is __ with __ fibers formed by a __ slurry.",
+    "options": [
+      "glass; SiC; glass",
+      "SiC; glass; SiC",
+      "iron; glass; iron",
+      "glass; iron; glass",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-025",
+    "chapter": 24,
+    "set": 1,
+    "question": "Glass is __ compared to SiC.",
+    "options": [
+      "more stiff",
+      "less stiff",
+      "the same stiffness",
+      "zero stiffness",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-026",
+    "chapter": 24,
+    "set": 1,
+    "question": "An example of a randomly oriented particle-reinforced metal-matrix composite is __ steel.",
+    "options": [
+      "spheroidite",
+      "ferrite",
+      "martensite",
+      "austenite",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-027",
+    "chapter": 24,
+    "set": 1,
+    "question": "In spheroidite steel, the matrix is __ which is __, and the particles are __, which are __.",
+    "options": [
+      "alpha ferrite; ductile; Fe3C cementite; ductile",
+      "alpha ferrite; ductile; Fe3C cementite; brittle",
+      "Fe3C cementite; brittle; alpha ferrite; brittle",
+      "Fe3C cementite; brittle; alpha ferrite; ductile",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-028",
+    "chapter": 24,
+    "set": 1,
+    "question": "An example of a randomly oriented particle-reinforced polymer-matrix composite is __.",
+    "options": [
+      "a boat sail",
+      "an optical fiber",
+      "an automobile tire",
+      "a fiberglass boat",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-029",
+    "chapter": 24,
+    "set": 1,
+    "question": "In an automobile tire, the matrix is __ which is __, and the particles are __, which are __.",
+    "options": [
+      "carbon black; compliant; rubber; stiffer",
+      "rubber; stiff; carbon black; more compliant",
+      "carbon black; stiff; rubber; more compliant",
+      "rubber; compliant; carbon black; stiffer",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s1-030",
+    "chapter": 24,
+    "set": 1,
+    "question": "A laminated composite panel is typically made of __ and __ __- reinforced sheets.",
+    "options": [
+      "1-D; 2-D; fiber",
+      "stacked; bonded; fiber",
+      "1-D; 2-D; particle",
+      "stacked; bonded; particle",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-001",
+    "chapter": 24,
+    "set": 2,
+    "question": "The stacking sequence of the reinforced sheets in a laminated composite panel is typically __ followed by __ degrees, and this sequence is repeated multiple times.",
+    "options": [
+      "0; 0",
+      "0; 90",
+      "0; 60",
+      "0; 45",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-002",
+    "chapter": 24,
+    "set": 2,
+    "question": "The benefits of a laminated composite panel include __.",
+    "options": [
+      "in-plane stiffness",
+      "out-of-plane stiffness",
+      "in-plane flexibility",
+      "in-plane ductility",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-003",
+    "chapter": 24,
+    "set": 2,
+    "question": "Examples of polymer matrices used in polymer-matrix-composites include __, and __.",
+    "options": [
+      "iron; polyester; urethane",
+      "epoxy; ceramic; urethane",
+      "epoxy; polyester; SiO2",
+      "lead glass; polyester; urethane",
+      "epoxy; polyester; urethane"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-004",
+    "chapter": 24,
+    "set": 2,
+    "question": "Polymer matrices have __ density.",
+    "options": [
+      "high",
+      "zero",
+      "infinite",
+      "low",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-005",
+    "chapter": 24,
+    "set": 2,
+    "question": "Examples of fibers that are used in polymer-matrix composites include __, __ and __.",
+    "options": [
+      "lead glass; borosilicate glass; high silica glass",
+      "graphite; Kevlar; boron",
+      "iron; nickel; chromium",
+      "Pb; Sn; Cd",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-006",
+    "chapter": 24,
+    "set": 2,
+    "question": "The drawbacks of polymer-matrix composites include __ operating temperature, __ coefficients of thermal expansion, issues with __ absorption, and __ elastic modulus.",
+    "options": [
+      "low; high; moisture; low",
+      "high; high; oxygen; low",
+      "high; low; moisture; high",
+      "low; low; oxygen; high",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-007",
+    "chapter": 24,
+    "set": 2,
+    "question": "A PMC composite is a __ composite.",
+    "options": [
+      "poly-molecule",
+      "polymer-matrix",
+      "polymer-metal",
+      "poly-metal",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-008",
+    "chapter": 24,
+    "set": 2,
+    "question": "In a PMC composite, the __ holds fibers in place.",
+    "options": [
+      "reinforcement",
+      "particles",
+      "matrix",
+      "precipitates",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-009",
+    "chapter": 24,
+    "set": 2,
+    "question": "In a PMC composite, the matrix transfers __ in __ fibers or __ fiber composites.",
+    "options": [
+      "electric fields; continuous; discontinuous",
+      "magnetic fields; broken; short",
+      "metallic conduction; continuous; discontinuous",
+      "stress; broken; short",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-010",
+    "chapter": 24,
+    "set": 2,
+    "question": "In a PMC composite, the matrix acts as a __ to the environment, and __ fiber surfaces.",
+    "options": [
+      "conduit; protects",
+      "conduit; exposes",
+      "barrier; exposes",
+      "barrier; protects",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-011",
+    "chapter": 24,
+    "set": 2,
+    "question": "In a PMC composite, the matrix controls inter-laminar and in-plane __.",
+    "options": [
+      "mass",
+      "volume",
+      "shear strength",
+      "pressure",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-012",
+    "chapter": 24,
+    "set": 2,
+    "question": "In a PMC composite, the matrix controls __ and __ resistance.",
+    "options": [
+      "processibility; magnetic",
+      "processibility; heat",
+      "sentience; heat",
+      "sentience; magnetic",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-013",
+    "chapter": 24,
+    "set": 2,
+    "question": "In a PMC composite, the matrix can contribute to __ tolerance.",
+    "options": [
+      "damage",
+      "stress",
+      "strain",
+      "fatigue",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-014",
+    "chapter": 24,
+    "set": 2,
+    "question": "A non-reinforced polymer resin has a strength of about 1E-2 psi. When it is reinforced with short fibers, its strength __ to __ psi in a longitudinal direction.",
+    "options": [
+      "increases; 4E2",
+      "increases; 4E-2",
+      "decreases; 2E-4",
+      "decreases; 2E4",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-015",
+    "chapter": 24,
+    "set": 2,
+    "question": "A non-reinforced polymer resin has a strength of about 1E-2 psi. When it is reinforced with continuous long fibers, its strength __ to __ psi in a longitudinal direction.",
+    "options": [
+      "decreases; 1E-13",
+      "increases; 1E-13",
+      "increases; 13E-2",
+      "decreases; 13E-2",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-016",
+    "chapter": 24,
+    "set": 2,
+    "question": "The strength (in a longitudinal direction) of a short-fiber reinforced PMC is __ that (in a longitudinal direction) of a long-continuous fiber reinforced PMC.",
+    "options": [
+      "less than",
+      "greater than",
+      "equal to",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-017",
+    "chapter": 24,
+    "set": 2,
+    "question": "The strength of a short-fiber reinforced PMC, in a longitudinal direction, is __ that of the same PMC in a transverse direction.",
+    "options": [
+      "less than",
+      "greater than",
+      "equal to",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-018",
+    "chapter": 24,
+    "set": 2,
+    "question": "The strength of a continuous-long-fiber reinforced PMC, in a longitudinal direction, is __ that of the same PMC in a transverse direction.",
+    "options": [
+      "less than",
+      "greater than",
+      "equal to",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-019",
+    "chapter": 24,
+    "set": 2,
+    "question": "A Boeing 757 uses __ for the rudder.",
+    "options": [
+      "graphite",
+      "steel",
+      "plastic",
+      "ceramic",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-020",
+    "chapter": 24,
+    "set": 2,
+    "question": "A Boeing 757 uses a __ composite for the engine-strut fairings.",
+    "options": [
+      "steel",
+      "plastic",
+      "Kevlar/fiberglass",
+      "ceramic",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-021",
+    "chapter": 24,
+    "set": 2,
+    "question": "A Boeing 757 uses a __ composite for the wing leading-edge lower panels.",
+    "options": [
+      "steel",
+      "plastic",
+      "Kevlar/fiberglass",
+      "ceramic",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-022",
+    "chapter": 24,
+    "set": 2,
+    "question": "A Boeing 757 uses a __ composite for the wing trailing-edge lower panels.",
+    "options": [
+      "steel",
+      "plastic",
+      "ceramic",
+      "graphite/Kevlar + Kevlar mat",
+      "none of the above"
+    ],
+    "correctIndex": 3,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-023",
+    "chapter": 24,
+    "set": 2,
+    "question": "When we look at Polymer matrix performance as a function of Mach number (speed of plane with respect to sound), __ composites are the best choice for very high airplane speeds of about 10 Mach.",
+    "options": [
+      "carbon-carbon",
+      "steel",
+      "plastic",
+      "ceramic",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-024",
+    "chapter": 24,
+    "set": 2,
+    "question": "Carbon-carbon composites can operate at temperatures as high as __ to __ degrees C.",
+    "options": [
+      "7.5; 9.5",
+      "750; 950",
+      "75; 95",
+      "7500; 9500",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-025",
+    "chapter": 24,
+    "set": 2,
+    "question": "The specific strength of aluminum alloys is __ that of titanium alloys.",
+    "options": [
+      "less than",
+      "greater than",
+      "equal to",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-026",
+    "chapter": 24,
+    "set": 2,
+    "question": "The specific strength of titanium metal-matrix composites is __ that of titanium alloys.",
+    "options": [
+      "less than",
+      "greater than",
+      "equal to",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-027",
+    "chapter": 24,
+    "set": 2,
+    "question": "The specific strength of aluminum metal-matrix composites is __ that of aluminum alloys.",
+    "options": [
+      "less than",
+      "greater than",
+      "equal to",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-028",
+    "chapter": 24,
+    "set": 2,
+    "question": "The specific strength of carbon-fiber epoxy composites is __ that of aluminum alloys.",
+    "options": [
+      "less than",
+      "greater than",
+      "equal to",
+      "infinite compared to",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-029",
+    "chapter": 24,
+    "set": 2,
+    "question": "Polyimides have __ heat-deflection temperatures compared to epoxies.",
+    "options": [
+      "lower",
+      "higher",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch24-s2-030",
+    "chapter": 24,
+    "set": 2,
+    "question": "Polyimides are __ in cost per pound, compared to epoxies.",
+    "options": [
+      "lower",
+      "higher",
+      "the same",
+      "infinite",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
