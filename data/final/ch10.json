@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ch10-s1-001",
+    "chapter": 10,
+    "set": 1,
+    "question": "Different atomic __ and defect geometries of __ have different __.",
+    "options": [
+      "mechanisms; diffusion; activation energies",
+      "strengths; activation; weaknesses",
+      "particles; diffusion; speeds",
+      "mechanisms; creep; potential energies",
+      "none of the above"
+    ],
+    "correctIndex": 0,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch10-s1-005",
+    "chapter": 10,
+    "set": 1,
+    "question": "Physical factors that can affect diffusivity include __ and __.",
+    "options": [
+      "nuclear size; diffusing-atom bond-strength",
+      "atom size; diffusing-atom bond-angle",
+      "nuclear size; host-atom bond-strength",
+      "nuclear size; diffusing-atom bond-angle",
+      "atom size; host-atom bond-strength"
+    ],
+    "correctIndex": 4,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch10-s1-029",
+    "chapter": 10,
+    "set": 1,
+    "question": "In substitutional diffusion, the diffusion occurs by a process where __ and __ exchange positions.",
+    "options": [
+      "interstitials; substitutionals",
+      "atoms; vacancies",
+      "impurities; matrix atoms",
+      "atoms; interstitials",
+      "none of the above"
+    ],
+    "correctIndex": 1,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  },
+  {
+    "id": "ch10-s1-030",
+    "chapter": 10,
+    "set": 1,
+    "question": "The rate of substitutional diffusion depends on the number of __ in the material, and the __ to exchange __ and __.",
+    "options": [
+      "interstitials; kinetic energy; impurities; vacancies",
+      "vacancies; potential energy; atoms; substitutionals",
+      "vacancies; activation energy; atoms; vacancies",
+      "interstitials; kinetic energy; impurities; substitutionals",
+      "none of the above"
+    ],
+    "correctIndex": 2,
+    "box": 0,
+    "correctStreak": 0,
+    "lastSeen": null,
+    "dueAt": null
+  }
+]
