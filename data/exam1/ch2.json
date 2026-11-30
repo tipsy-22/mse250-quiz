@@ -562,7 +562,13 @@
     "chapter": 2,
     "set": 2,
     "question": "The principal quantum number is designated by the letter __.",
-    "options": ["p", "P", "q", "Q", "n"],
+    "options": [
+      "p",
+      "P",
+      "q",
+      "Q",
+      "n"
+    ],
     "correctIndex": 4,
     "box": 0,
     "correctStreak": 0,
@@ -574,7 +580,13 @@
     "chapter": 2,
     "set": 2,
     "question": "The orbital quantum number is designated by the lower-case letter __.",
-    "options": ["q", "o", "l (lower-case L)", "n", "N"],
+    "options": [
+      "q",
+      "o",
+      "l (lower-case L)",
+      "n",
+      "N"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -586,7 +598,13 @@
     "chapter": 2,
     "set": 2,
     "question": "The outermost electrons in an atom are called __ electrons.",
-    "options": ["conduction", "conductive", "tensile", "valence", "quantum"],
+    "options": [
+      "conduction",
+      "conductive",
+      "tensile",
+      "valence",
+      "quantum"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -616,7 +634,13 @@
     "chapter": 2,
     "set": 2,
     "question": "In the Bohr model of the atom, the first shell can contain up to __ electrons.",
-    "options": ["2", "3", "4", "6", "8"],
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -628,7 +652,13 @@
     "chapter": 2,
     "set": 2,
     "question": "In the Bohr model of the atom, the second shell can contain up to __ electrons.",
-    "options": ["2", "3", "8", "4", "6"],
+    "options": [
+      "2",
+      "3",
+      "8",
+      "4",
+      "6"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -640,7 +670,13 @@
     "chapter": 2,
     "set": 2,
     "question": "In the Bohr model of the atom, the third shell can contain up to __ electrons.",
-    "options": ["2", "4", "8", "18", "36"],
+    "options": [
+      "2",
+      "4",
+      "8",
+      "18",
+      "36"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
@@ -652,7 +688,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Electrons fill the energy levels of an atom from the lowest-energy orbital shell upwards. On this basis, the first orbital shell to be filled is __.",
-    "options": ["1s", "1p", "1d", "2s", "2p"],
+    "options": [
+      "1s",
+      "1p",
+      "1d",
+      "2s",
+      "2p"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -664,7 +706,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Electrons fill the energy levels of an atom from the lowest-energy orbital shell upwards. On this basis, the second orbital shell to be filled is __.",
-    "options": ["1s", "2s", "1p", "1d", "2p"],
+    "options": [
+      "1s",
+      "2s",
+      "1p",
+      "1d",
+      "2p"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -802,7 +850,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Elements with completely filled valence shells are typically __ gases.",
-    "options": ["valence", "conduction", "noble", "ignoble", "reactive"],
+    "options": [
+      "valence",
+      "conduction",
+      "noble",
+      "ignoble",
+      "reactive"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -814,7 +868,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Elements that are just one electron short of a complete outer valence shell are __.",
-    "options": ["inert", "halogens", "noble", "hallucinogens", "insane"],
+    "options": [
+      "inert",
+      "halogens",
+      "noble",
+      "hallucinogens",
+      "insane"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -862,7 +922,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Hydrogen has 1 proton. What is its electron configuration? __.",
-    "options": ["1s1", "1p1", "1d1", "1s2", "2s1"],
+    "options": [
+      "1s1",
+      "1p1",
+      "1d1",
+      "1s2",
+      "2s1"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -874,7 +940,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Helium has 2 protons. What is its electron configuration? __.",
-    "options": ["1s1", "1s2", "1p1", "1p2", "2s2"],
+    "options": [
+      "1s1",
+      "1s2",
+      "1p1",
+      "1p2",
+      "2s2"
+    ],
     "correctIndex": 1,
     "box": 0,
     "correctStreak": 0,
@@ -886,7 +958,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Lithium has 3 protons. What is its electron configuration? __.",
-    "options": ["1s1", "1s2", "1s2 2s1", "1s3", "3s3"],
+    "options": [
+      "1s1",
+      "1s2",
+      "1s2 2s1",
+      "1s3",
+      "3s3"
+    ],
     "correctIndex": 2,
     "box": 0,
     "correctStreak": 0,
@@ -952,7 +1030,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Ionic bonding results from __ of electrons.",
-    "options": ["transfer", "sharing", "hoarding", "charging", "discharging"],
+    "options": [
+      "transfer",
+      "sharing",
+      "hoarding",
+      "charging",
+      "discharging"
+    ],
     "correctIndex": 0,
     "box": 0,
     "correctStreak": 0,
@@ -964,7 +1048,13 @@
     "chapter": 2,
     "set": 2,
     "question": "Covalent bonding results from __ of electrons.",
-    "options": ["transfer", "hoarding", "charging", "sharing", "discharging"],
+    "options": [
+      "transfer",
+      "hoarding",
+      "charging",
+      "sharing",
+      "discharging"
+    ],
     "correctIndex": 3,
     "box": 0,
     "correctStreak": 0,
